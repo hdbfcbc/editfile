@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <!-- الترميز وإعدادات التجاوب مع شاشات الجوال -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- وسوم تحسين محركات البحث (SEO) لأداة رفع جودة الصور -->
+  <title>رفع جودة الصور إلى 4K مجاناً | أدواتي السريعة</title>
+  <meta name="description" content="ارفع جودة صورك وكبّر أبعادها حتى دقة 4K داخل متصفحك مباشرة مع تحسين الحدة وتقليل التشويش ومقارنة تفاعلية قبل وبعد، دون رفع أي ملفات لسيرفر خارجي.">
+  <meta name="keywords" content="رفع جودة الصور, تكبير الصور إلى 4K, تحسين وضوح الصور, بديل Upscayl اونلاين, زيادة دقة الصور, أدواتي السريعة">
+  <meta name="robots" content="index, follow">
+
+  <!-- وسوم المشاركة الاجتماعية (Open Graph) -->
+  <meta property="og:title" content="رفع جودة الصور إلى 4K مجاناً | أدواتي السريعة">
+  <meta property="og:description" content="كبّر صورك وحسّن تفاصيلها محلياً داخل جهازك فقط مع مقارنة فورية قبل وبعد.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_AR">
+
+  <!-- خط Cairo العربي من Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- ربط ملف التنسيقات الموحد للموقع -->
+  <link rel="stylesheet" href="../css/main.css">
+
+  <!-- البيانات المنظمة (Structured Data) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "رفع جودة الصور إلى 4K - أدواتي السريعة",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "All",
+      "inLanguage": "ar",
+      "description": "أداة مجانية لتكبير الصور حتى 4K وتحسين حدتها وإزالة التشويش محلياً داخل المتصفح مع مقارنة قبل وبعد.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    }
+  </script>
+</head>
+<body data-page="upscale-image" data-base-path="../">
+  <!-- ================= الشريط العلوي الموحد (يُحقن عبر ../js/shared.js) ================= -->
+  <header id="site-header"></header>
+
+  <!-- ================= المحتوى الرئيسي ================= -->
+  <main class="main-content">
+    <!-- شريط مسار التنقل (Breadcrumb) -->
+    <div class="container breadcrumb-bar">
+      <nav class="breadcrumb" aria-label="مسار التنقل">
+        <a href="../index.html">الرئيسية</a>
+        <span aria-hidden="true">/</span>
+        <span class="breadcrumb__current">رفع جودة الصور إلى 4K</span>
+      </nav>
+    </div>
+
+    <!-- عنوان الأداة وتنبيه الخصوصية المحلية -->
+    <section class="hero hero--compact">
+      <div class="container hero__inner">
+        <h1 class="hero__title">رفع جودة الصور وتكبيرها إلى 4K</h1>
+        <p class="hero__subtitle">
+          حوّل صورك منخفضة أو متوسطة الدقة إلى صور أوضح بأبعاد تصل إلى 4K مع تحسين الحدة وتقليل التشويش ومقارنة فورية قبل وبعد.
+        </p>
+
+        <div class="privacy-banner" role="note" aria-label="تنبيه الخصوصية">
+          <svg class="privacy-banner__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            <path d="m9 12 2 2 4-4"></path>
+          </svg>
+          <span>تتم معالجة صورك محلياً داخل جهازك فقط ولا يتم رفع أي ملفات لسيرفر خارجي</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= بطاقة أداة رفع الجودة ================= -->
+    <section id="upscale-tool" class="tool-section" aria-label="مساحة عمل رفع جودة الصور">
+      <div class="container">
+        <div class="tool-card">
+          <!-- لوحة إعدادات التكبير والتحسين -->
+          <div class="controls-panel upscale-controls">
+            <!-- اختيار الدقة المستهدفة -->
+            <div class="control-group">
+              <label for="scaleSelect" class="control-label">الدقة المستهدفة</label>
+              <select id="scaleSelect" class="select-input">
+                <option value="4k" selected>4K UHD (الضلع الأكبر 3840 بكسل)</option>
+                <option value="2k">2K QHD (الضلع الأكبر 2560 بكسل)</option>
+                <option value="2x">تكبير 2× (ضعف الأبعاد)</option>
+                <option value="4x">تكبير 4× (أربعة أضعاف — بحد 4096 بكسل)</option>
+              </select>
+            </div>
+
+            <!-- اختيار نمط التحسين المستوحى من أوضاع Upscayl -->
+            <div class="control-group">
+              <label for="presetSelect" class="control-label">نمط التحسين</label>
+              <select id="presetSelect" class="select-input">
+                <option value="balanced" selected>متوازن — صور فوتوغرافية (موصى به)</option>
+                <option value="ultra-sharp">تفاصيل فائقة — مناظر ومنتجات</option>
+                <option value="portrait">صور شخصية — تنعيم ذكي وتقليل تشويش</option>
+                <option value="digital-art">رسوميات وشعارات / أنمي (حواف حادة)</option>
+              </select>
+            </div>
+
+            <!-- اختيار صيغة الحفظ -->
+            <div class="control-group">
+              <label for="formatSelect" class="control-label">صيغة الحفظ النهائية</label>
+              <select id="formatSelect" class="select-input">
+                <option value="image/png" selected>PNG (أعلى دقة بدون فقدان)</option>
+                <option value="image/webp">WebP (جودة فائقة بحجم أصغر)</option>
+                <option value="image/jpeg">JPG (جودة 95% وتوافق عالٍ)</option>
+              </select>
+            </div>
+
+            <!-- شريط التحكم في حدة التفاصيل -->
+            <div class="control-group upscale-controls__span-2">
+              <div class="control-group__header">
+                <label for="sharpnessRange" class="control-label">حدة التفاصيل وإبراز الحواف</label>
+                <span id="sharpnessValue" class="quality-value" dir="ltr">65%</span>
+              </div>
+              <input
+                type="range"
+                id="sharpnessRange"
+                class="range-slider"
+                min="0"
+                max="100"
+                step="1"
+                value="65"
+                aria-label="نسبة حدة التفاصيل من 0 إلى 100%"
+              >
+              <div class="range-scale" aria-hidden="true">
+                <span>0% (ناعم)</span>
+                <span>50%</span>
+                <span>100% (حدة قصوى)</span>
+              </div>
+            </div>
+
+            <!-- شريط تقليل التشويش قبل التكبير -->
+            <div class="control-group">
+              <div class="control-group__header">
+                <label for="denoiseRange" class="control-label">تقليل التشويش والضوضاء</label>
+                <span id="denoiseValue" class="quality-value" dir="ltr">25%</span>
+              </div>
+              <input
+                type="range"
+                id="denoiseRange"
+                class="range-slider"
+                min="0"
+                max="100"
+                step="1"
+                value="25"
+                aria-label="نسبة تقليل التشويش قبل التكبير من 0 إلى 100%"
+              >
+              <div class="range-scale" aria-hidden="true">
+                <span>0% (إيقاف)</span>
+                <span>50%</span>
+                <span>100% (تنظيف قوي)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- منطقة السحب والإفلات المشتركة -->
+          <div
+            id="dropZone"
+            class="drop-zone"
+            role="button"
+            tabindex="0"
+            aria-label="اسحب صورة وأفلتها هنا أو انقر لاختيار صورة من جهازك"
+          >
+            <input
+              type="file"
+              id="fileInput"
+              class="drop-zone__input"
+              accept="image/jpeg,image/png,image/webp"
+              aria-hidden="true"
+              tabindex="-1"
+            >
+            <div class="drop-zone__icon" aria-hidden="true">
+              <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9L12 3z"></path>
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              </svg>
+            </div>
+            <h2 class="drop-zone__title">اسحب صورتك وأفلتها هنا، أو انقر للاختيار من جهازك</h2>
+            <p class="drop-zone__subtitle">يدعم صيغ الصور: JPG • PNG • WebP</p>
+            <span class="drop-zone__btn">اختيار صورة</span>
+          </div>
+
+          <!-- مساحة العمل والمعالجة والمقارنة (تظهر بعد اختيار الصورة) -->
+          <div id="workspaceArea" class="upscale-workspace" hidden>
+            <!-- شريط الأبعاد ومعلومات الصورة -->
+            <div class="upscale-meta-bar">
+              <div id="dimensionsBar" class="summary-stats"></div>
+              <div class="upscale-actions">
+                <button type="button" id="upscaleBtn" class="btn btn--primary">
+                  رفع الجودة إلى 4K الآن
+                </button>
+                <button type="button" id="downloadBtn" class="btn btn--success" hidden>
+                  تحميل الصورة المحسّنة
+                </button>
+                <button type="button" id="resetBtn" class="btn btn--ghost">
+                  اختيار صورة أخرى
+                </button>
+              </div>
+            </div>
+
+            <!-- شريط التقدم أثناء المعالجة -->
+            <div id="progressBox" class="progress-box" hidden aria-live="polite">
+              <p id="progressText" class="progress-box__text">جاري تجهيز الصورة...</p>
+              <div class="progress-track">
+                <div id="progressFill" class="progress-fill"></div>
+              </div>
+            </div>
+
+            <!-- معاينة الصورة الأصلية قبل بدء المعالجة -->
+            <div id="originalPreviewBox" class="original-preview-box">
+              <span class="original-preview-box__label">معاينة الصورة الأصلية — اضبط الإعدادات ثم اضغط «رفع الجودة إلى 4K الآن»</span>
+              <img id="originalPreviewImg" class="original-preview-box__img" alt="معاينة الصورة الأصلية">
+            </div>
+
+            <!-- عارض المقارنة التفاعلية قبل وبعد -->
+            <div id="compareSection" class="compare-section" hidden>
+              <p class="compare-hint">
+                اسحب المؤشر يميناً ويساراً للمقارنة بين الصورة الأصلية والصورة بعد رفع الجودة
+              </p>
+
+              <div id="compareStage" class="compare-stage" dir="ltr">
+                <img id="afterImage" class="compare-img" alt="الصورة بعد رفع الجودة">
+                <img id="beforeImage" class="compare-img compare-img--before" alt="الصورة الأصلية قبل المعالجة">
+
+                <span class="compare-badge compare-badge--before">قبل (الأصلية)</span>
+                <span id="afterBadgeLabel" class="compare-badge compare-badge--after">بعد (4K محسّنة)</span>
+
+                <div class="compare-divider" aria-hidden="true">
+                  <span class="compare-handle">⇆</span>
+                </div>
+
+                <input
+                  type="range"
+                  id="compareSlider"
+                  class="compare-range"
+                  min="0"
+                  max="100"
+                  value="50"
+                  aria-label="مؤشر المقارنة بين الصورة الأصلية والصورة المحسّنة"
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= قسم الشرح والمميزات والأسئلة الشائعة ================= -->
+    <section class="seo-section" aria-label="شرح أداة رفع جودة الصور والأسئلة الشائعة">
+      <div class="container">
+        <div class="features-block">
+          <h2 class="section-title">كيف تعمل أداة رفع جودة الصور إلى 4K؟</h2>
+          <p class="section-intro">
+            تستخدم الأداة معالجة متعددة المراحل داخل متصفحك مباشرة: إزالة تشويش الضغط مع الحفاظ على الحواف، ثم تكبير تدريجي متعدد الخطوات للوصول إلى دقة 4K، وأخيراً تحسين ذكي لحدة الإضاءة (Luminance Sharpening) دون تشويه الألوان.
+          </p>
+
+          <div class="features-grid">
+            <article class="feature-card">
+              <span class="feature-card__badge">4K</span>
+              <h3 class="feature-card__title">تكبير تدريجي متعدد المراحل</h3>
+              <p class="feature-card__desc">بدلاً من التكبير المفاجئ الذي يسبب الضبابية، يتم تكبير الصورة على دفعات متدرجة حتى 3840 بكسل.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-card__badge">HD</span>
+              <h3 class="feature-card__title">إبراز التفاصيل وتقليل التشويش</h3>
+              <p class="feature-card__desc">أوضاع مخصصة للصور الفوتوغرافية والبورتريه والرسوميات مع تحكم مستقل في الحدة والتنعيم.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-card__badge">⇆</span>
+              <h3 class="feature-card__title">مقارنة تفاعلية قبل وبعد</h3>
+              <p class="feature-card__desc">اختبر النتيجة فورياً عبر شريط المقارنة المنقسم وحمّل الصورة بصيغة PNG أو WebP أو JPG.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="faq-block">
+          <h2 class="section-title">أسئلة شائعة حول رفع جودة الصور</h2>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary class="faq-item__question">ما الفرق بين هذه الأداة وبرامج سطح المكتب مثل Upscayl؟</summary>
+              <p class="faq-item__answer">
+                تعمل برامج سطح المكتب مثل Upscayl بالاعتماد على نماذج ذكاء اصطناعي ثقيلة على كرت الشاشة (GPU) لتوليد تفاصيل جديدة، بينما تعمل أداتنا <strong>مباشرة داخل المتصفح في ثوانٍ</strong> عبر التكبير التدريجي وتنظيف التشويش وإبراز حدة الإضاءة، مع الحفاظ التام على خصوصيتك دون تحميل برامج أو رفع صورك لأي سيرفر.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-item__question">ما أفضل صيغة لحفظ الصورة بعد رفع جودتها؟</summary>
+              <p class="faq-item__answer">
+                للحصول على أعلى وضوح بدون أي ضغط إضافي يُفضّل اختيار <strong>PNG</strong>، أما إذا كنت تريد رفع الصورة لموقع ويب بحجم ملف أصغر مع جودة عالية فاختر <strong>WebP</strong>.
+              </p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= التذييل الموحد (يُحقن عبر ../js/shared.js) ================= -->
+  <footer id="site-footer"></footer>
+
+  <!-- السكربت المشترك للموقع -->
+  <script src="../js/shared.js" defer></script>
+  <!-- منطق أداة رفع جودة الصور -->
+  <script src="upscale-image.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <!-- الترميز وإعدادات التجاوب مع شاشات الجوال -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- وسوم تحسين محركات البحث (SEO) لأداة تقسيم PDF -->
+  <title>تقسيم ملفات PDF واستخراج الصفحات مجاناً | أدواتي السريعة</title>
+  <meta name="description" content="قسّم ملفات PDF واستخرج صفحات أو نطاقات محددة (مثل 1-3, 5) مباشرة داخل متصفحك بخصوصية تامة دون رفع ملفاتك لأي سيرفر خارجي.">
+  <meta name="keywords" content="تقسيم PDF, استخراج صفحات PDF, قص ملف PDF, فصل صفحات PDF اونلاين, أدواتي السريعة">
+  <meta name="robots" content="index, follow">
+
+  <!-- وسوم المشاركة الاجتماعية (Open Graph) -->
+  <meta property="og:title" content="تقسيم ملفات PDF واستخراج الصفحات مجاناً | أدواتي السريعة">
+  <meta property="og:description" content="تتم معالجة ملفات PDF محلياً داخل جهازك فقط ولا يتم رفعها لأي سيرفر خارجي.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_AR">
+
+  <!-- خط Cairo العربي من Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- ربط ملف التنسيقات الموحد للموقع -->
+  <link rel="stylesheet" href="../css/main.css">
+
+  <!-- البيانات المنظمة (Structured Data) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "تقسيم ملفات PDF - أدواتي السريعة",
+      "applicationCategory": "UtilityApplication",
+      "operatingSystem": "All",
+      "inLanguage": "ar",
+      "description": "أداة مجانية لتقسيم ملفات PDF واستخراج صفحات أو نطاقات محددة محلياً داخل المتصفح.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    }
+  </script>
+</head>
+<body data-page="split-pdf" data-base-path="../">
+  <!-- ================= الشريط العلوي الموحد (يُحقن عبر ../js/shared.js) ================= -->
+  <header id="site-header"></header>
+
+  <!-- ================= المحتوى الرئيسي ================= -->
+  <main class="main-content">
+    <!-- شريط مسار التنقل (Breadcrumb) -->
+    <div class="container breadcrumb-bar">
+      <nav class="breadcrumb" aria-label="مسار التنقل">
+        <a href="../index.html">الرئيسية</a>
+        <span aria-hidden="true">/</span>
+        <span class="breadcrumb__current">تقسيم ملفات PDF</span>
+      </nav>
+    </div>
+
+    <!-- عنوان الأداة وتنبيه الخصوصية المحلية -->
+    <section class="hero hero--compact">
+      <div class="container hero__inner">
+        <h1 class="hero__title">تقسيم ملفات PDF واستخراج الصفحات</h1>
+        <p class="hero__subtitle">
+          ارفع ملف PDF ثم حدد أرقام الصفحات أو النطاقات التي ترغب في استخراجها في ملف PDF جديد خلال ثوانٍ.
+        </p>
+
+        <div class="privacy-banner" role="note" aria-label="تنبيه الخصوصية">
+          <svg class="privacy-banner__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            <path d="m9 12 2 2 4-4"></path>
+          </svg>
+          <span>تتم معالجة ملفات PDF محلياً داخل جهازك فقط ولا يتم رفعها لأي سيرفر خارجي</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= بطاقة أداة تقسيم PDF ================= -->
+    <section id="split-pdf-tool" class="tool-section" aria-label="مساحة عمل تقسيم ملفات PDF">
+      <div class="container">
+        <div class="tool-card">
+          <!-- منطقة السحب والإفلات المشتركة -->
+          <div
+            id="dropZone"
+            class="drop-zone"
+            role="button"
+            tabindex="0"
+            aria-label="اسحب ملف PDF وأفلته هنا أو انقر لاختيار ملف من جهازك"
+          >
+            <input
+              type="file"
+              id="fileInput"
+              class="drop-zone__input"
+              accept="application/pdf,.pdf"
+              aria-hidden="true"
+              tabindex="-1"
+            >
+            <div class="drop-zone__icon" aria-hidden="true">
+              <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="9" y1="15" x2="15" y2="15"></line>
+              </svg>
+            </div>
+            <h2 class="drop-zone__title">اسحب ملف PDF وأفلته هنا، أو انقر للاختيار من جهازك</h2>
+            <p class="drop-zone__subtitle">يدعم ملفات PDF بكافة أحجامها — معالجة فورية داخل المتصفح</p>
+            <span class="drop-zone__btn">اختيار ملف PDF</span>
+          </div>
+
+          <!-- مساحة العمل بعد تحميل ملف PDF -->
+          <div id="splitWorkspace" class="pdf-workspace" hidden>
+            <!-- شريط معلومات الملف المرفوع -->
+            <div id="fileInfoBar" class="pdf-file-banner">
+              <div class="pdf-file-banner__meta">
+                <span class="pdf-file-banner__icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                  </svg>
+                </span>
+                <div>
+                  <h2 id="pdfFileName" class="pdf-file-banner__title"></h2>
+                  <div class="pdf-file-banner__details">
+                    <span id="pdfFileSize" class="summary-stats__pill" dir="ltr"></span>
+                    <span id="pdfPageCount" class="summary-stats__pill summary-stats__savings"></span>
+                  </div>
+                </div>
+              </div>
+              <button type="button" id="changeFileBtn" class="btn btn--ghost">
+                اختيار ملف آخر
+              </button>
+            </div>
+
+            <!-- لوحة تحديد الصفحات ونطاقات الاستخراج -->
+            <div class="range-panel">
+              <label for="pageRangeInput" class="control-label">
+                أدخل أرقام أو نطاقات الصفحات المراد استخراجها (افصل بينها بفاصلة)
+              </label>
+              <input
+                type="text"
+                id="pageRangeInput"
+                class="text-input"
+                dir="ltr"
+                placeholder="مثال: 1-3, 5, 8-10"
+                autocomplete="off"
+              >
+
+              <!-- أزرار اختيار سريعة للنطاقات الشائعة -->
+              <div class="quick-chips" aria-label="اختيارات سريعة للصفحات">
+                <button type="button" id="chipFirstHalf" class="chip-btn">النصف الأول</button>
+                <button type="button" id="chipSecondHalf" class="chip-btn">النصف الثاني</button>
+                <button type="button" id="chipOdd" class="chip-btn">الصفحات الفردية</button>
+                <button type="button" id="chipEven" class="chip-btn">الصفحات الزوجية</button>
+                <button type="button" id="chipAll" class="chip-btn">جميع الصفحات</button>
+              </div>
+
+              <p id="rangeFeedback" class="range-feedback" aria-live="polite"></p>
+
+              <div>
+                <button type="button" id="splitBtn" class="btn btn--primary" disabled>
+                  استخراج الصفحات وتحميل PDF
+                </button>
+              </div>
+            </div>
+
+            <!-- شريط النتيجة بعد نجاح الاستخراج -->
+            <div id="splitResultBanner" class="result-banner" hidden aria-live="polite">
+              <p id="splitResultInfo" class="result-banner__text"></p>
+              <button type="button" id="downloadSplitBtn" class="btn btn--success">
+                تحميل الملف مرة أخرى
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= شرح مبسط لكيفية كتابة النطاقات ================= -->
+    <section class="seo-section" aria-label="طريقة تقسيم ملفات PDF">
+      <div class="container">
+        <h2 class="section-title">أمثلة سريعة لتحديد الصفحات</h2>
+        <div class="features-grid">
+          <article class="feature-card">
+            <span class="feature-card__badge" dir="ltr">1-4</span>
+            <h3 class="feature-card__title">نطاق متتالي</h3>
+            <p class="feature-card__desc">لكتابة صفحات متصلة مثل من الصفحة الأولى إلى الرابعة اكتب <strong>1-4</strong>.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-card__badge" dir="ltr">2, 7</span>
+            <h3 class="feature-card__title">صفحات متفرقة</h3>
+            <p class="feature-card__desc">لاستخراج صفحات محددة فقط افصل بينها بفاصلة مثل <strong>2, 7, 11</strong>.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-card__badge" dir="ltr">1-3, 5</span>
+            <h3 class="feature-card__title">نطاقات وصفحات معاً</h3>
+            <p class="feature-card__desc">يمكنك دمج الطريقتين معاً مثل <strong>1-3, 5, 9-12</strong> في ملف واحد جديد.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= التذييل الموحد (يُحقن عبر ../js/shared.js) ================= -->
+  <footer id="site-footer"></footer>
+
+  <!-- مكتبة pdf-lib عبر CDN لمعالجة ملفات PDF محلياً في المتصفح -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js" defer></script>
+  <!-- السكربت المشترك للموقع -->
+  <script src="../js/shared.js" defer></script>
+  <!-- منطق أداة تقسيم PDF -->
+  <script src="split-pdf.js" defer></script>
+</body>
+</html>
