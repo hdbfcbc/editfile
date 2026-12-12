@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <!-- الترميز وإعدادات التجاوب مع شاشات الجوال -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- وسوم تحسين محركات البحث (SEO) لأداة ضغط الصور -->
+  <title>ضغط وتصغير الصور مجاناً (JPG, PNG, WebP) | EditFileOS</title>
+  <meta name="description" content="اضغط وصغّر حجم صور JPG و PNG و WebP بسرعة فائقة وأمان كامل داخل متصفحك عبر EditFileOS بدون رفع الصور لأي سيرفر، مع التصدير الفردي أو كملف ZIP.">
+  <meta name="keywords" content="ضغط الصور, تصغير حجم الصور, تحويل إلى WebP, تقليل حجم JPG, ضغط صور ZIP, EditFileOS">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://editfileos.com/tools/compress-image.html" />
+
+  <!-- وسوم المشاركة الاجتماعية (Open Graph) -->
+  <meta property="og:site_name" content="EditFileOS">
+  <meta property="og:title" content="ضغط وتصغير الصور مجاناً (JPG, PNG, WebP) | EditFileOS">
+  <meta property="og:description" content="قلّل حجم صورك داخل المتصفح بسرعة وأمان دون رفع أي ملفات لسيرفر خارجي، وحمّل النتيجة فردياً أو في ملف ZIP.">
+  <meta property="og:url" content="https://editfileos.com/tools/compress-image.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_AR">
+
+  <!-- خط Cairo العربي من Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- ربط ملف التنسيقات الموحد للموقع -->
+  <link rel="stylesheet" href="../css/main.css">
+
+  <!-- البيانات المنظمة (Structured Data) لأداة ضغط الصور -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "name": "ضغط وتصغير الصور - EditFileOS",
+          "url": "https://editfileos.com/tools/compress-image.html",
+          "applicationCategory": "MultimediaApplication",
+          "operatingSystem": "All",
+          "inLanguage": "ar",
+          "description": "أداة مجانية لضغط وتصغير الصور (JPG و PNG و WebP) محلياً داخل المتصفح مع التصدير كملف ZIP.",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "ما صيغ الصور المدعومة في أداة ضغط الصور؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "تدعم الأداة استقبال صور JPG و PNG و WebP، كما تتيح لك حفظ النتيجة بنفس الصيغة الأصلية أو تحويلها إلى JPG أو WebP لتوفير مساحة أكبر."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "هل يتم رفع صوري إلى أي سيرفر عند استخدام EditFileOS؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "لا، تتم عملية الضغط بالكامل محلياً داخل متصفحك باستخدام HTML5 Canvas، ولا تغادر صورك جهازك مطلقاً."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "ما أفضل نسبة جودة لضغط الصور دون فقدان الوضوح؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "النسبة الافتراضية 80% تمنحك توازناً مثالياً بين تقليل الحجم والحفاظ على التفاصيل، ولتصغير صور PNG بشكل أكبر يُنصح بالتحويل إلى صيغة WebP."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+</head>
+<body data-page="compress-image" data-base-path="../">
+  <!-- ================= الشريط العلوي الموحد (يُحقن عبر ../js/shared.js) ================= -->
+  <header id="site-header"></header>
+
+  <!-- ================= المحتوى الرئيسي ================= -->
+  <main class="main-content">
+    <!-- شريط مسار التنقل (Breadcrumb) -->
+    <div class="container breadcrumb-bar">
+      <nav class="breadcrumb" aria-label="مسار التنقل">
+        <a href="../index.html">الرئيسية</a>
+        <span aria-hidden="true">/</span>
+        <span class="breadcrumb__current">ضغط وتصغير الصور</span>
+      </nav>
+    </div>
+
+    <!-- عنوان الأداة وتنبيه الخصوصية المحلية -->
+    <section class="hero hero--compact">
+      <div class="container hero__inner">
+        <h1 class="hero__title">ضغط وتصغير الصور</h1>
+        <p class="hero__subtitle">
+          ارفع صورة أو مجموعة صور دفعة واحدة، تحكم في نسبة الجودة وصيغة الحفظ، وحمّل النتيجة فوراً.
+        </p>
+
+        <div class="privacy-banner" role="note" aria-label="تنبيه الخصوصية">
+          <svg class="privacy-banner__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            <path d="m9 12 2 2 4-4"></path>
+          </svg>
+          <span>تتم معالجة صورك محلياً داخل جهازك فقط ولا يتم رفع أي ملفات لسيرفر خارجي</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= بطاقة أداة ضغط الصور ================= -->
+    <section id="compressor-tool" class="tool-section" aria-label="مساحة عمل ضغط الصور">
+      <div class="container">
+        <div class="tool-card">
+          <!-- لوحة التحكم في الجودة وصيغة الإخراج -->
+          <div class="controls-panel">
+            <!-- شريط تمرير الجودة (10% إلى 100%، الافتراضي 80%) -->
+            <div class="control-group">
+              <div class="control-group__header">
+                <label for="qualityRange" class="control-label">جودة الضغط</label>
+                <div class="quality-badges">
+                  <span id="qualityHint" class="quality-hint">توازن مثالي بين الجودة والحجم</span>
+                  <span id="qualityValue" class="quality-value" dir="ltr">80%</span>
+                </div>
+              </div>
+              <input
+                type="range"
+                id="qualityRange"
+                class="range-slider"
+                min="10"
+                max="100"
+                step="1"
+                value="80"
+                aria-label="التحكم في جودة الضغط من 10% إلى 100%"
+              >
+              <div class="range-scale" aria-hidden="true">
+                <span>10% (أصغر حجم)</span>
+                <span>50%</span>
+                <span>100% (أعلى جودة)</span>
+              </div>
+            </div>
+
+            <!-- قائمة اختيار صيغة الحفظ -->
+            <div class="control-group">
+              <label for="formatSelect" class="control-label">صيغة الحفظ</label>
+              <select id="formatSelect" class="select-input">
+                <option value="original" selected>نفس الصيغة الأصلية</option>
+                <option value="image/jpeg">JPG (مناسب للصور الفوتوغرافية)</option>
+                <option value="image/webp">WebP (أصغر حجم وأعلى كفاءة للويب)</option>
+              </select>
+              <p id="pngFormatNote" class="control-note" hidden>
+                ملاحظة: صور PNG غير فاقدة للبيانات؛ للحصول على توفير أكبر جرّب التحويل إلى WebP أو JPG.
+              </p>
+            </div>
+          </div>
+
+          <!-- منطقة السحب والإفلات (تُدار عبر دالة setupDropZone المشتركة) -->
+          <div
+            id="dropZone"
+            class="drop-zone"
+            role="button"
+            tabindex="0"
+            aria-label="اسحب الصور وأفلتها هنا أو انقر لاختيار صور من جهازك"
+          >
+            <input
+              type="file"
+              id="fileInput"
+              class="drop-zone__input"
+              accept="image/jpeg,image/png,image/webp"
+              multiple
+              aria-hidden="true"
+              tabindex="-1"
+            >
+            <div class="drop-zone__icon" aria-hidden="true">
+              <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="17 8 12 3 7 8"></polyline>
+                <line x1="12" y1="3" x2="12" y2="15"></line>
+              </svg>
+            </div>
+            <h2 class="drop-zone__title">اسحب الصور وأفلتها هنا، أو انقر للاختيار من جهازك</h2>
+            <p class="drop-zone__subtitle">يدعم اختيار صورة أو عدة صور دفعة واحدة: JPG • PNG • WebP</p>
+            <span class="drop-zone__btn">اختيار الصور</span>
+          </div>
+
+          <!-- شريط الإحصائيات والتحميل الجماعي بصيغة ZIP -->
+          <div id="resultsHeader" class="results-header" hidden>
+            <div id="summaryStats" class="summary-stats"></div>
+            <div class="results-actions">
+              <button type="button" id="downloadAllBtn" class="btn btn--primary">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span>تحميل الكل كملف ZIP</span>
+              </button>
+              <button type="button" id="clearAllBtn" class="btn btn--ghost">
+                مسح الكل
+              </button>
+            </div>
+          </div>
+
+          <!-- شبكة عرض بطاقات معاينة الصور -->
+          <div id="resultsGrid" class="results-grid" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= قسم الشرح وخطوات الاستخدام والأسئلة الشائعة (SEO) ================= -->
+    <section class="seo-section" aria-label="شرح أداة ضغط الصور والأسئلة الشائعة">
+      <div class="container">
+        <div class="features-block">
+          <h2 class="section-title">كيف تعمل أداة ضغط الصور في EditFileOS؟</h2>
+          <p class="section-intro">
+            تتيح لك هذه الأداة تقليل حجم الصور بنسبة كبيرة مع الحفاظ على جودتها البصرية لتسريع مواقع الويب وتوفير مساحة التخزين، وذلك بسرعة فائقة وخصوصية تامة عبر المعالجة المحلية داخل متصفحك بدون رفع أي ملفات للسيرفر.
+          </p>
+
+          <div class="features-grid">
+            <article class="feature-card">
+              <span class="feature-card__badge">1</span>
+              <h3 class="feature-card__title">اختر صورك دفعة واحدة</h3>
+              <p class="feature-card__desc">اسحب صور JPG أو PNG أو WebP وأفلتها في المنطقة المخصصة، أو اختر عشرات الصور معاً من جهازك.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-card__badge">2</span>
+              <h3 class="feature-card__title">خصص الجودة وصيغة الحفظ</h3>
+              <p class="feature-card__desc">حرّك شريط الجودة بين 10% و100% واختر الحفظ بنفس الصيغة أو التحويل إلى WebP أو JPG مع معاينة فورية.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-card__badge">3</span>
+              <h3 class="feature-card__title">حمّل منفردة أو كملف ZIP</h3>
+              <p class="feature-card__desc">راقب نسبة التوفير لكل صورة باللون الأخضر ثم حمّلها مباشرة أو اجمعها في ملف ZIP واحد.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="faq-block">
+          <h2 class="section-title">الأسئلة الشائعة حول ضغط الصور</h2>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary class="faq-item__question">ما صيغ الصور المدعومة في أداة ضغط الصور؟</summary>
+              <p class="faq-item__answer">
+                تدعم الأداة استقبال صور <strong>JPG</strong> و<strong>PNG</strong> و<strong>WebP</strong>، وتسمح لك بتصديرها بنفس الصيغة الأصلية أو تحويلها إلى <strong>WebP</strong> أو <strong>JPG</strong>.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-item__question">هل يتم رفع صوري إلى أي سيرفر عند استخدام EditFileOS؟</summary>
+              <p class="faq-item__answer">
+                لا، تتم عملية الضغط بالكامل محلياً داخل متصفحك باستخدام تقنية HTML5 Canvas، ولا يتم رفع صورك أو حفظها في أي خادم خارجي.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-item__question">ما أفضل نسبة جودة لضغط الصور دون فقدان الوضوح؟</summary>
+              <p class="faq-item__answer">
+                النسبة الافتراضية <strong>80%</strong> مثالية لمعظم الصور الفوتوغرافية، أما لصور PNG الشفافة فيُفضّل اختيار التحويل إلى <strong>WebP</strong> لتحقيق أكبر توفير ممكن في الحجم.
+              </p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= التذييل الموحد (يُحقن عبر ../js/shared.js) ================= -->
+  <footer id="site-footer"></footer>
+
+  <!-- مكتبة JSZip عبر CDN لتجميع الصور المضغوطة في ملف ZIP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js" defer></script>
+  <!-- السكربت المشترك للموقع -->
+  <script src="../js/shared.js" defer></script>
+  <!-- منطق أداة ضغط الصور -->
+  <script src="compress-image.js" defer></script>
+</body>
+</html>
