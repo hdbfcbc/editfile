@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <!-- Character Encoding & Responsive Viewport -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Meta Tags for Organize PDF -->
+  <title>Organize &amp; Reorder PDF Pages Online Free | EditFileOS</title>
+  <meta name="description" content="Preview PDF page thumbnails, reorder pages via drag and drop, rotate or delete pages, and export a clean PDF locally inside your browser on EditFileOS.">
+  <meta name="keywords" content="organize PDF, reorder PDF pages, rearrange PDF pages, sort PDF thumbnails, EditFileOS">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://editfileos.com/tools/organize-pdf.html" />
+
+  <!-- Open Graph Social Sharing Tags -->
+  <meta property="og:site_name" content="EditFileOS">
+  <meta property="og:title" content="Organize &amp; Reorder PDF Pages Online Free | EditFileOS">
+  <meta property="og:description" content="Rearrange, rotate, or delete PDF pages visually with drag-and-drop thumbnails locally on your device.">
+  <meta property="og:url" content="https://editfileos.com/tools/organize-pdf.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Unified Stylesheet -->
+  <link rel="stylesheet" href="../css/main.css">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "name": "Organize PDF - EditFileOS",
+          "url": "https://editfileos.com/tools/organize-pdf.html",
+          "applicationCategory": "UtilityApplication",
+          "operatingSystem": "All",
+          "inLanguage": "en",
+          "description": "Free client-side tool to reorder PDF pages with drag and drop, rotate pages, or delete unwanted pages locally in your browser.",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How do I rearrange pages inside a PDF?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Drag any page thumbnail and drop it into its new spot, or use the ◀ and ▶ buttons beneath each thumbnail for precise positioning."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I delete or rotate pages while organizing my PDF?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Each page card includes quick controls to move earlier/later, rotate 90 degrees, or delete the page before saving."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are my PDFs uploaded to a server when organizing pages?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Page thumbnails and the final reordered PDF are generated entirely inside your web browser."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+</head>
+<body data-page="organize-pdf" data-base-path="../">
+  <!-- ================= Unified Header ================= -->
+  <header id="site-header"></header>
+
+  <!-- ================= Main Content ================= -->
+  <main class="main-content">
+    <!-- Breadcrumb -->
+    <div class="container breadcrumb-bar">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span aria-hidden="true">/</span>
+        <span class="breadcrumb__current">Organize PDF</span>
+      </nav>
+    </div>
+
+    <!-- Tool Hero & Privacy Banner -->
+    <section class="hero hero--compact">
+      <div class="container hero__inner">
+        <h1 class="hero__title">Organize &amp; Reorder PDF Pages</h1>
+        <p class="hero__subtitle">
+          Drag pages to reorder them, remove unwanted pages, or rotate individual thumbnails and export an organized PDF instantly.
+        </p>
+
+        <div class="privacy-banner" role="note" aria-label="Privacy Notice">
+          <svg class="privacy-banner__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            <path d="m9 12 2 2 4-4"></path>
+          </svg>
+          <span>PDF files are processed locally inside your browser and never uploaded to any external server</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Organize PDF Tool Card ================= -->
+    <section id="organize-pdf-tool" class="tool-section" aria-label="Organize PDF Workspace">
+      <div class="container">
+        <div class="tool-card">
+          <!-- Drop Zone -->
+          <div
+            id="dropZone"
+            class="drop-zone"
+            role="button"
+            tabindex="0"
+            aria-label="Drag and drop a PDF file here or click to select from your device"
+          >
+            <input
+              type="file"
+              id="fileInput"
+              class="drop-zone__input"
+              accept="application/pdf,.pdf"
+              aria-hidden="true"
+              tabindex="-1"
+            >
+            <div class="drop-zone__icon" aria-hidden="true">
+              <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+              </svg>
+            </div>
+            <h2 class="drop-zone__title">Drag &amp; drop a PDF file here, or click to select</h2>
+            <p class="drop-zone__subtitle">Sort pages via drag and drop with instant rotation and deletion</p>
+            <span class="drop-zone__btn">Select PDF File</span>
+          </div>
+
+          <!-- Active Workspace -->
+          <div id="organizeWorkspace" class="pdf-workspace" hidden>
+            <div class="pdf-file-banner">
+              <div class="pdf-file-banner__meta">
+                <span class="pdf-file-banner__icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                  </svg>
+                </span>
+                <div>
+                  <h2 id="pdfFileName" class="pdf-file-banner__title"></h2>
+                  <div class="pdf-file-banner__details">
+                    <span id="pdfFileSize" class="summary-stats__pill" dir="ltr"></span>
+                    <span id="pdfPageCount" class="summary-stats__pill summary-stats__savings"></span>
+                  </div>
+                </div>
+              </div>
+              <button type="button" id="changeFileBtn" class="btn btn--ghost">Choose Another File</button>
+            </div>
+
+            <!-- Organize Toolbar -->
+            <div class="pages-toolbar">
+              <div class="pages-toolbar__meta">
+                <span>Current page count: <strong id="currentPagesCount">0</strong></span>
+                <button type="button" id="reverseOrderBtn" class="btn btn--secondary btn--sm">Reverse Order ⇅</button>
+                <button type="button" id="resetOrderBtn" class="btn btn--ghost btn--sm">Restore Original Order</button>
+              </div>
+              <div class="pages-toolbar__actions">
+                <button type="button" id="saveOrganizedBtn" class="btn btn--primary" disabled>
+                  Save &amp; Download Organized PDF
+                </button>
+              </div>
+            </div>
+
+            <!-- Sortable Pages Grid -->
+            <div id="pagesGrid" class="pages-grid" aria-label="Reorderable PDF thumbnails"></div>
+
+            <!-- Result Banner -->
+            <div id="organizeResultBanner" class="result-banner" hidden aria-live="polite">
+              <p id="organizeResultInfo" class="result-banner__text"></p>
+              <button type="button" id="downloadOrganizedBtn" class="btn btn--success">
+                Download PDF Again
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SEO Guide & FAQ Section ================= -->
+    <section class="seo-section" aria-label="How to Organize PDF Pages and FAQ">
+      <div class="container">
+        <div class="features-block">
+          <h2 class="section-title">How to Organize and Reorder PDF Pages on EditFileOS</h2>
+          <p class="section-intro">
+            Take complete control over page sequence in any PDF — drag cards into place, reverse page order, rotate crooked pages, or drop extra pages locally in your browser.
+          </p>
+
+          <div class="features-grid">
+            <article class="feature-card">
+              <span class="feature-card__badge">1</span>
+              <h3 class="feature-card__title">Open Your PDF</h3>
+              <p class="feature-card__desc">Upload a PDF document to inspect every page cleanly laid out as numbered thumbnail cards.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-card__badge">2</span>
+              <h3 class="feature-card__title">Sort, Rotate &amp; Trim</h3>
+              <p class="feature-card__desc">Drag thumbnails to rearrange pages, or use card buttons to move, rotate 90°, or delete.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-card__badge">3</span>
+              <h3 class="feature-card__title">Export Updated PDF</h3>
+              <p class="feature-card__desc">Click save to download your newly organized PDF in seconds.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="faq-block">
+          <h2 class="section-title">Frequently Asked Questions About Organizing PDFs</h2>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary class="faq-item__question">Does Organize PDF work smoothly on mobile touchscreens?</summary>
+              <p class="faq-item__answer">
+                Yes. In addition to mouse drag and drop, every page card has tappable ◀ and ▶ buttons for moving pages easily on phones and tablets.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-item__question">Can I flip the page order of a scanned PDF in one click?</summary>
+              <p class="faq-item__answer">
+                Yes. Click "Reverse Order ⇅" in the toolbar to invert all pages from last to first immediately.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-item__question">Are my PDF documents kept private during editing?</summary>
+              <p class="faq-item__answer">
+                Absolutely. All processing executes 100% inside your browser, and your documents are never uploaded to an external server.
+              </p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= Unified Footer ================= -->
+  <footer id="site-footer"></footer>
+
+  <!-- Client-side PDF libraries via CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer></script>
+  <script src="../js/shared.js" defer></script>
+  <script src="organize-pdf.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://editfileos.com/sitemap.xml

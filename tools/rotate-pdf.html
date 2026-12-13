@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <!-- Character Encoding & Responsive Viewport -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Meta Tags for Rotate PDF -->
+  <title>Rotate PDF Pages 90°, 180°, or 270° Online Free | EditFileOS</title>
+  <meta name="description" content="Rotate all PDF pages or individual pages left, right, or 180 degrees with live visual preview inside your browser via EditFileOS — zero file uploads.">
+  <meta name="keywords" content="rotate PDF, turn PDF pages, fix upside down PDF, rotate PDF pages permanently, EditFileOS">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://editfileos.com/tools/rotate-pdf.html" />
+
+  <!-- Open Graph Social Sharing Tags -->
+  <meta property="og:site_name" content="EditFileOS">
+  <meta property="og:title" content="Rotate PDF Pages 90°, 180°, or 270° Online Free | EditFileOS">
+  <meta property="og:description" content="Fix sideways or upside-down PDF pages locally on your device with fast visual previews and full privacy.">
+  <meta property="og:url" content="https://editfileos.com/tools/rotate-pdf.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Unified Stylesheet -->
+  <link rel="stylesheet" href="../css/main.css">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "name": "Rotate PDF - EditFileOS",
+          "url": "https://editfileos.com/tools/rotate-pdf.html",
+          "applicationCategory": "UtilityApplication",
+          "operatingSystem": "All",
+          "inLanguage": "en",
+          "description": "Free browser-based tool to rotate all or specific PDF pages by 90, 180, or 270 degrees permanently without server uploads.",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Can I rotate just one page in a PDF without turning the rest?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Click the rotate buttons beneath any individual page thumbnail, or enter specific page numbers in the range field to rotate only those pages."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does rotating PDF pages reduce text or image clarity?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Rotation updates the PDF page orientation metadata directly without re-encoding images or rasterizing text."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are my PDFs uploaded to a server for rotation?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. All thumbnail previews and rotation changes happen locally inside your browser."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+</head>
+<body data-page="rotate-pdf" data-base-path="../">
+  <!-- ================= Unified Header ================= -->
+  <header id="site-header"></header>
+
+  <!-- ================= Main Content ================= -->
+  <main class="main-content">
+    <!-- Breadcrumb -->
+    <div class="container breadcrumb-bar">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span aria-hidden="true">/</span>
+        <span class="breadcrumb__current">Rotate PDF</span>
+      </nav>
+    </div>
+
+    <!-- Tool Hero & Privacy Banner -->
+    <section class="hero hero--compact">
+      <div class="container hero__inner">
+        <h1 class="hero__title">Rotate PDF Pages</h1>
+        <p class="hero__subtitle">
+          Fix scanned or upside-down PDF pages (90°, 180°, or 270°) across an entire document or specific pages.
+        </p>
+
+        <div class="privacy-banner" role="note" aria-label="Privacy Notice">
+          <svg class="privacy-banner__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            <path d="m9 12 2 2 4-4"></path>
+          </svg>
+          <span>PDF files are processed locally on your device and never uploaded to any external server</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Rotate PDF Tool Card ================= -->
+    <section id="rotate-pdf-tool" class="tool-section" aria-label="Rotate PDF Workspace">
+      <div class="container">
+        <div class="tool-card">
+          <!-- Drop Zone -->
+          <div
+            id="dropZone"
+            class="drop-zone"
+            role="button"
+            tabindex="0"
+            aria-label="Drag and drop a PDF file here or click to select from your device"
+          >
+            <input
+              type="file"
+              id="fileInput"
+              class="drop-zone__input"
+              accept="application/pdf,.pdf"
+              aria-hidden="true"
+              tabindex="-1"
+            >
+            <div class="drop-zone__icon" aria-hidden="true">
+              <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="23 4 23 10 17 10"></polyline>
+                <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+              </svg>
+            </div>
+            <h2 class="drop-zone__title">Drag &amp; drop a PDF file here, or click to select</h2>
+            <p class="drop-zone__subtitle">Rotate individual pages or apply batch rotation with instant preview</p>
+            <span class="drop-zone__btn">Select PDF File</span>
+          </div>
+
+          <!-- Active Workspace -->
+          <div id="rotateWorkspace" class="pdf-workspace" hidden>
+            <div class="pdf-file-banner">
+              <div class="pdf-file-banner__meta">
+                <span class="pdf-file-banner__icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                  </svg>
+                </span>
+                <div>
+                  <h2 id="pdfFileName" class="pdf-file-banner__title"></h2>
+                  <div class="pdf-file-banner__details">
+                    <span id="pdfFileSize" class="summary-stats__pill" dir="ltr"></span>
+                    <span id="pdfPageCount" class="summary-stats__pill summary-stats__savings"></span>
+                  </div>
+                </div>
+              </div>
+              <button type="button" id="changeFileBtn" class="btn btn--ghost">Choose Another File</button>
+            </div>
+
+            <!-- Batch & Range Controls -->
+            <div class="range-panel">
+              <div class="quick-chips" aria-label="Rotate all pages">
+                <button type="button" id="rotateAllRightBtn" class="btn btn--secondary btn--sm">Rotate All 90° Right ↻</button>
+                <button type="button" id="rotateAllLeftBtn" class="btn btn--secondary btn--sm">Rotate All 90° Left ↺</button>
+                <button type="button" id="rotateAll180Btn" class="btn btn--secondary btn--sm">Flip All 180°</button>
+                <button type="button" id="resetRotationsBtn" class="btn btn--ghost btn--sm">Reset Rotation</button>
+              </div>
+
+              <div class="controls-grid" style="margin-top: 8px;">
+                <div class="control-group">
+                  <label for="rotateRangeInput" class="control-label">Rotate specific pages (optional)</label>
+                  <input
+                    type="text"
+                    id="rotateRangeInput"
+                    class="text-input"
+                    dir="ltr"
+                    placeholder="Example: 1-3, 5 (leave blank for all pages)"
+                    autocomplete="off"
+                  >
+                </div>
+
+                <div class="control-group">
+                  <label for="applyAngleSelect" class="control-label">Angle to apply</label>
+                  <div style="display:flex; gap:10px; align-items:center;">
+                    <select id="applyAngleSelect" class="select-input">
+                      <option value="90">+90° (Clockwise)</option>
+                      <option value="180">180° (Upside Down)</option>
+                      <option value="270">+270° (Counter-Clockwise)</option>
+                    </select>
+                    <button type="button" id="applyRangeRotateBtn" class="btn btn--secondary">Apply to Range</button>
+                  </div>
+                </div>
+              </div>
+
+              <p id="rotateFeedback" class="range-feedback" aria-live="polite"></p>
+            </div>
+
+            <!-- Toolbar & Save -->
+            <div class="pages-toolbar">
+              <div class="pages-toolbar__meta">
+                <span>Modified pages: <strong id="modifiedPagesCount">0</strong></span>
+              </div>
+              <div class="pages-toolbar__actions">
+                <button type="button" id="saveRotatedBtn" class="btn btn--primary" disabled>
+                  Save &amp; Download Rotated PDF
+                </button>
+              </div>
+            </div>
+
+            <!-- Thumbnails Grid -->
+            <div id="pagesGrid" class="pages-grid" aria-label="Preview and rotate PDF pages"></div>
+
+            <!-- Result Banner -->
+            <div id="rotateResultBanner" class="result-banner" hidden aria-live="polite">
+              <p id="rotateResultInfo" class="result-banner__text"></p>
+              <button type="button" id="downloadRotatedBtn" class="btn btn--success">
+                Download PDF Again
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SEO Guide & FAQ Section ================= -->
+    <section class="seo-section" aria-label="How to Rotate PDF Pages and FAQ">
+      <div class="container">
+        <div class="features-block">
+          <h2 class="section-title">How to Rotate PDF Pages on EditFileOS</h2>
+          <p class="section-intro">
+            Fix sideways scans or upside-down PDF pages effortlessly with instant visual thumbnails — rotate single pages or whole documents right inside your browser.
+          </p>
+
+          <div class="features-grid">
+            <article class="feature-card">
+              <span class="feature-card__badge">1</span>
+              <h3 class="feature-card__title">Upload Your PDF</h3>
+              <p class="feature-card__desc">Load your PDF file to render live thumbnail previews for every page.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-card__badge">2</span>
+              <h3 class="feature-card__title">Choose Rotation Angle</h3>
+              <p class="feature-card__desc">Rotate all pages at once, target a page range, or use ↻ and ↺ buttons on individual cards.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-card__badge">3</span>
+              <h3 class="feature-card__title">Save Permanently</h3>
+              <p class="feature-card__desc">Click save to download a permanently rotated PDF ready for sharing or printing.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="faq-block">
+          <h2 class="section-title">Frequently Asked Questions About Rotating PDFs</h2>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary class="faq-item__question">Can I rotate specific pages while leaving others unchanged?</summary>
+              <p class="faq-item__answer">
+                Yes. Click ↻ or ↺ on any page card to rotate it individually, or type page numbers such as <strong>2-4, 7</strong> and click "Apply to Range".
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-item__question">Will my document lose sharpness or selectable text after rotation?</summary>
+              <p class="faq-item__answer">
+                Not at all. PDF orientation metadata is updated cleanly while preserving original text layers and image resolution.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-item__question">Does rotation happen without uploading files to a server?</summary>
+              <p class="faq-item__answer">
+                Yes. Processing runs 100% client-side in your browser to protect private and official documents.
+              </p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= Unified Footer ================= -->
+  <footer id="site-footer"></footer>
+
+  <!-- Client-side PDF libraries via CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer></script>
+  <script src="../js/shared.js" defer></script>
+  <script src="rotate-pdf.js" defer></script>
+</body>
+</html>
