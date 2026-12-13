@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <!-- Character Encoding & Responsive Viewport -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Meta Tags for Homepage -->
+  <title>EditFileOS | 11 Free Client-Side PDF &amp; Image Tools in Your Browser</title>
+  <meta name="description" content="EditFileOS offers 11 free, fast, and 100% private PDF, spreadsheet, and image tools right inside your browser. Compress and upscale images to 4K, merge, split, and organize PDFs, convert Excel to PDF, protect PDFs, and more with zero uploads.">
+  <meta name="keywords" content="EditFileOS, PDF tools, image compressor, AI image upscaler 4K, merge PDF, split PDF, organize PDF, rotate PDF pages, delete PDF pages, Excel to PDF, CSV to PDF, PDF to Excel, protect PDF password, images to PDF, PDF to images, resize images">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://editfileos.com/" />
+
+  <!-- Open Graph Social Sharing Tags -->
+  <meta property="og:site_name" content="EditFileOS">
+  <meta property="og:title" content="EditFileOS | 11 Free Client-Side PDF &amp; Image Tools in Your Browser">
+  <meta property="og:description" content="Process images, spreadsheets, and PDF files locally on your device using 11 fast, privacy-first browser tools without uploading a single file to any server.">
+  <meta property="og:url" content="https://editfileos.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Unified Stylesheet -->
+  <link rel="stylesheet" href="css/main.css">
+
+  <!-- Structured Data (JSON-LD) for Google Search -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "name": "EditFileOS",
+          "url": "https://editfileos.com/",
+          "inLanguage": "en",
+          "description": "EditFileOS is a free suite of 11 browser-based tools to edit, convert, protect, compress, and upscale PDFs, spreadsheets, and images locally with full privacy."
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Are my images or PDF documents ever uploaded to a server on EditFileOS?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Every tool on EditFileOS runs 100% locally inside your browser using client-side APIs (HTML5 Canvas, WebGPU/WASM, SheetJS, jsPDF, and pdf-lib). Your files never leave your device."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which tools are available on EditFileOS?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The platform includes 11 active tools: 6 PDF tools (Merge PDF, Split PDF, Organize PDF with page reordering, rotation, and deletion, Excel / CSV to PDF, PDF to Excel / CSV, and Protect PDF) and 5 Image & Conversion tools (Compress Images, AI Image Upscaler 4K, Resize & Convert Images, Images to PDF, and PDF to Images)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is EditFileOS free and mobile-friendly?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. All tools are completely free with no account required, and the responsive layout works smoothly across phones, tablets, and desktop browsers."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why is in-browser processing faster and safer than traditional converters?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Traditional online tools force you to upload large files to remote servers and wait to download them again. EditFileOS processes files immediately on your own hardware without network delays or server storage."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+</head>
+<body data-page="home" data-base-path="">
+  <!-- ================= Unified Header (injected via js/shared.js) ================= -->
+  <header id="site-header"></header>
+
+  <!-- ================= Main Content ================= -->
+  <main class="main-content">
+    <!-- Hero & Privacy Assurance -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <h1 class="hero__title">Fast, Private PDF &amp; Image Tools — Directly Inside Your Browser</h1>
+        <p class="hero__subtitle">
+          Compress images, upscale photos to 4K with AI, convert formats, and merge, split, rotate, or organize PDFs on your own device without installing software or uploading files.
+        </p>
+
+        <!-- Local Privacy Banner -->
+        <div class="privacy-banner" role="note" aria-label="Privacy Guarantee">
+          <svg class="privacy-banner__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            <path d="m9 12 2 2 4-4"></path>
+          </svg>
+          <span>All files are processed 100% locally in your browser — nothing is ever uploaded to a server</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Tools Grid ================= -->
+    <section id="tools-grid" class="tools-hub" aria-label="Available Tools">
+      <div class="container">
+        <!-- Category Filter Tabs -->
+        <div class="filter-tabs" role="group" aria-label="Filter tools by category">
+          <button type="button" class="filter-tab filter-tab--active" data-filter="all" aria-pressed="true">
+            All Tools (11)
+          </button>
+          <button type="button" class="filter-tab" data-filter="pdf" aria-pressed="false">
+            PDF Tools (6)
+          </button>
+          <button type="button" class="filter-tab" data-filter="image" aria-pressed="false">
+            Image &amp; Conversion Tools (5)
+          </button>
+        </div>
+
+        <div class="tools-grid">
+          <!-- 1. Compress Images -->
+          <a href="tools/compress-image.html" class="tool-tile tool-tile--active" data-category="image">
+            <div class="tool-tile__top">
+              <span class="tool-tile__icon tool-tile__icon--blue" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                  <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                  <polyline points="21 15 16 10 5 21"></polyline>
+                </svg>
+              </span>
+              <span class="tool-tile__status tool-tile__status--live">Available</span>
+            </div>
+            <h2 class="tool-tile__title">Compress Images</h2>
+            <p class="tool-tile__desc">
+              Reduce JPG, PNG, and WebP file sizes with custom quality control, format conversion, and batch ZIP export.
+            </p>
+            <span class="tool-tile__cta">
+              Open Tool
+              <span aria-hidden="true">→</span>
+            </span>
+          </a>
+
+          <!-- 2. AI Image Upscaler 4K -->
+          <a href="tools/upscale-image.html" class="tool-tile tool-tile--active" data-category="image">
+            <div class="tool-tile__top">
+              <span class="tool-tile__icon tool-tile__icon--purple" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9L12 3z"></path>
+                  <path d="M5 18l.9 2.1L8 21l-2.1.9L5 24l-.9-2.1L2 21l2.1-.9L5 18z" transform="translate(0 -2)"></path>
+                  <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+                </svg>
+              </span>
+              <span class="tool-tile__status tool-tile__status--live">Available</span>
+            </div>
+            <h2 class="tool-tile__title">AI Image Upscaler 4K</h2>
+            <p class="tool-tile__desc">
+              Enlarge photos and restore crisp details up to 4K locally using AI (WebGPU / multi-core CPU) with interactive before/after zoom.
+            </p>
+            <span class="tool-tile__cta">
+              Open Tool
+              <span aria-hidden="true">→</span>
+            </span>
+          </a>
+
+          <!-- 3. Split PDF -->
+          <a href="tools/split-pdf.html" class="tool-tile tool-tile--active" data-category="pdf">
+            <div class="tool-tile__top">
+              <span class="tool-tile__icon tool-tile__icon--red" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="9" y1="15" x2="15" y2="15"></line>
+                </svg>
+              </span>
+              <span class="tool-tile__status tool-tile__status--live">Available</span>
+            </div>
+            <h2 class="tool-tile__title">Split PDF</h2>
+            <p class="tool-tile__desc">
+              Extract exact pages or custom ranges (e.g., 1-3, 5) from any PDF document instantly inside your browser.
+            </p>
+            <span class="tool-tile__cta">
+              Open Tool
+              <span aria-hidden="true">→</span>
+            </span>
+          </a>
+
+          <!-- 4. Merge PDF -->
+          <a href="tools/merge-pdf.html" class="tool-tile tool-tile--active" data-category="pdf">
+            <div class="tool-tile__top">
+              <span class="tool-tile__icon tool-tile__icon--amber" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="8" y="2" width="13" height="15" rx="2"></rect>
+                  <path d="M4 7H3a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-1"></path>
+                </svg>
+              </span>
+              <span class="tool-tile__status tool-tile__status--live">Available</span>
+            </div>
+            <h2 class="tool-tile__title">Merge PDF</h2>
+            <p class="tool-tile__desc">
+              Combine multiple PDF files into one document with effortless drag-and-drop reordering and instant export.
+            </p>
+            <span class="tool-tile__cta">
+              Open Tool
+              <span aria-hidden="true">→</span>
+            </span>
+          </a>
+
+          <!-- 5. Resize & Convert Images -->
+          <a href="tools/convert-image.html" class="tool-tile tool-tile--active" data-category="image">
+            <div class="tool-tile__top">
+              <span class="tool-tile__icon tool-tile__icon--teal" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <polyline points="9 21 3 21 3 15"></polyline>
+                  <line x1="21" y1="3" x2="14" y2="10"></line>
+                  <line x1="3" y1="21" x2="10" y2="14"></line>
+                </svg>
+              </span>
+              <span class="tool-tile__status tool-tile__status--live">Available</span>
+            </div>
+            <h2 class="tool-tile__title">Resize &amp; Convert Images</h2>
+            <p class="tool-tile__desc">
+              Adjust width and height with aspect-ratio lock and convert batches between JPG, PNG, and WebP with ZIP download.
+            </p>
+            <span class="tool-tile__cta">
+              Open Tool
+              <span aria-hidden="true">→</span>
+            </span>
+          </a>
+
+          <!-- 6. Images to PDF -->
+          <a href="tools/images-to-pdf.html" class="tool-tile tool-tile--active" data-category="image">
+            <div class="tool-tile__top">
+              <span class="tool-tile__icon tool-tile__icon--amber" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="12" height="14" rx="2"></rect>
+                  <path d="M9 17v2a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"></path>
+                </svg>
+              </span>
+              <span class="tool-tile__status tool-tile__status--live">Available</span>
+            </div>
+            <h2 class="tool-tile__title">Images to PDF</h2>
+            <p class="tool-tile__desc">
+              Combine JPG, PNG, and WebP images into a single PDF document with custom ordering, margins, and page size.
+            </p>
+            <span class="tool-tile__cta">
+              Open Tool
+              <span aria-hidden="true">→</span>
+            </span>
+          </a>
+
+          <!-- 7. PDF to Images -->
+          <a href="tools/pdf-to-images.html" class="tool-tile tool-tile--active" data-category="image">
+            <div class="tool-tile__top">
+              <span class="tool-tile__icon tool-tile__icon--red" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <circle cx="10" cy="13" r="1.5"></circle>
+                  <path d="m17 18-3-3-4 4"></path>
+                </svg>
+              </span>
+              <span class="tool-tile__status tool-tile__status--live">Available</span>
+            </div>
+            <h2 class="tool-tile__title">PDF to Images</h2>
+            <p class="tool-tile__desc">
+              Render PDF pages as crisp PNG or JPG images at up to 3x resolution and download individually or as a ZIP archive.
+            </p>
+            <span class="tool-tile__cta">
+              Open Tool
+              <span aria-hidden="true">→</span>
+            </span>
+          </a>
+
+          <!-- 8. Organize PDF -->
+          <a href="tools/organize-pdf.html" class="tool-tile tool-tile--active" data-category="pdf">
+            <div class="tool-tile__top">
+              <span class="tool-tile__icon tool-tile__icon--teal" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                  <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                  <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                  <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                </svg>
+              </span>
+              <span class="tool-tile__status tool-tile__status--live">Available</span>
+            </div>
+            <h2 class="tool-tile__title">Organize PDF</h2>
+            <p class="tool-tile__desc">
+              Preview all document pages, drag and drop to reorder, rotate, or delete pages, then save the updated PDF.
+            </p>
+            <span class="tool-tile__cta">
+              Open Tool
+              <span aria-hidden="true">→</span>
+            </span>
+          </a>
+
+          <!-- 9. Excel / CSV to PDF -->
+          <a href="tools/excel-to-pdf.html" class="tool-tile tool-tile--active" data-category="pdf">
+            <div class="tool-tile__top">
+              <span class="tool-tile__icon tool-tile__icon--emerald" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <path d="M8 13h8"></path>
+                  <path d="M8 17h8"></path>
+                  <path d="M10 9H8"></path>
+                </svg>
+              </span>
+              <span class="tool-tile__status tool-tile__status--live">Available</span>
+            </div>
+            <h2 class="tool-tile__title">Excel / CSV to PDF</h2>
+            <p class="tool-tile__desc">
+              Preview .xlsx, .xls, and .csv spreadsheets and export cleanly formatted PDF tables with sheet, layout, and font options.
+            </p>
+            <span class="tool-tile__cta">
+              Open Tool
+              <span aria-hidden="true">→</span>
+            </span>
+          </a>
+
+          <!-- 10. PDF to Excel / CSV -->
+          <a href="tools/pdf-to-excel.html" class="tool-tile tool-tile--active" data-category="pdf">
+            <div class="tool-tile__top">
+              <span class="tool-tile__icon tool-tile__icon--blue" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                  <line x1="3" y1="9" x2="21" y2="9"></line>
+                  <line x1="3" y1="15" x2="21" y2="15"></line>
+                  <line x1="9" y1="3" x2="9" y2="21"></line>
+                  <line x1="15" y1="3" x2="15" y2="21"></line>
+                </svg>
+              </span>
+              <span class="tool-tile__status tool-tile__status--live">Available</span>
+            </div>
+            <h2 class="tool-tile__title">PDF to Excel / CSV</h2>
+            <p class="tool-tile__desc">
+              Extract structured tables and numeric text from digital PDFs, preview rows live, and download as .xlsx or .csv.
+            </p>
+            <span class="tool-tile__cta">
+              Open Tool
+              <span aria-hidden="true">→</span>
+            </span>
+          </a>
+
+          <!-- 11. Protect PDF -->
+          <a href="tools/protect-pdf.html" class="tool-tile tool-tile--active" data-category="pdf">
+            <div class="tool-tile__top">
+              <span class="tool-tile__icon tool-tile__icon--indigo" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
+              </span>
+              <span class="tool-tile__status tool-tile__status--live">Available</span>
+            </div>
+            <h2 class="tool-tile__title">Protect PDF</h2>
+            <p class="tool-tile__desc">
+              Encrypt PDF documents with strong AES-256 password protection and granular printing or copying permissions right on your device.
+            </p>
+            <span class="tool-tile__cta">
+              Open Tool
+              <span aria-hidden="true">→</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Features & FAQ Section (SEO) ================= -->
+    <section class="seo-section" aria-label="Platform Features and Frequently Asked Questions">
+      <div class="container">
+        <div class="features-block">
+          <h2 class="section-title">Why Choose EditFileOS?</h2>
+          <p class="section-intro">
+            EditFileOS is engineered to deliver fast, practical PDF and image processing with zero server uploads, keeping every file safely inside your browser.
+          </p>
+
+          <div class="features-grid">
+            <article class="feature-card">
+              <span class="feature-card__badge">1</span>
+              <h3 class="feature-card__title">100% Guaranteed Privacy</h3>
+              <p class="feature-card__desc">Your files never leave your computer or phone; every compression, edit, and conversion runs locally.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-card__badge">2</span>
+              <h3 class="feature-card__title">Instant Zero-Upload Speed</h3>
+              <p class="feature-card__desc">Skip slow server queues and bandwidth limits — processing starts immediately on your own hardware.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-card__badge">3</span>
+              <h3 class="feature-card__title">Built for Desktop &amp; Mobile</h3>
+              <p class="feature-card__desc">Clean, responsive interface designed for effortless file handling on phones, tablets, and desktops.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- FAQ -->
+        <div id="faq" class="faq-block">
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary class="faq-item__question">Are my photos or PDF documents uploaded to any server on EditFileOS?</summary>
+              <p class="faq-item__answer">
+                No. All processing happens locally inside your web browser using client-side technologies. Your files are never sent to or stored on an external server.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-item__question">What tools are currently available on EditFileOS?</summary>
+              <p class="faq-item__answer">
+                EditFileOS offers 11 fully active tools: 6 PDF tools (<strong>Merge PDF</strong>, <strong>Split PDF</strong>, <strong>Organize PDF</strong> — reorder, rotate, and delete pages, <strong>Excel / CSV to PDF</strong>, <strong>PDF to Excel / CSV</strong>, and <strong>Protect PDF</strong>) and 5 Image &amp; Conversion tools (<strong>Compress Images</strong>, <strong>AI Image Upscaler 4K</strong>, <strong>Resize &amp; Convert Images</strong>, <strong>Images to PDF</strong>, and <strong>PDF to Images</strong>).
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-item__question">Is EditFileOS completely free and mobile-compatible?</summary>
+              <p class="faq-item__answer">
+                Yes, every tool is 100% free with no registration required, and the layout adapts smoothly to mobile, tablet, and desktop screens.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-item__question">Why is local browser processing faster than traditional file converters?</summary>
+              <p class="faq-item__answer">
+                Traditional sites upload large documents to a remote server, queue the job, and send back the output. EditFileOS processes everything right on your device, eliminating upload wait times.
+              </p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= Unified Footer (injected via js/shared.js) ================= -->
+  <footer id="site-footer"></footer>
+
+  <!-- Shared Site Script -->
+  <script src="js/shared.js" defer></script>
+</body>
+</html>

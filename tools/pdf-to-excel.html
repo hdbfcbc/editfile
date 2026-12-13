@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <!-- Character Encoding & Responsive Viewport -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Meta Tags for PDF to Excel / CSV -->
+  <title>Convert PDF to Excel &amp; CSV Online Free (.xlsx, .csv) | EditFileOS</title>
+  <meta name="description" content="Extract tables and structured text from digital PDFs, preview rows live, and download as Excel (.xlsx) or CSV locally inside your browser on EditFileOS.">
+  <meta name="keywords" content="PDF to Excel, PDF to CSV, extract PDF table, PDF to xlsx, digital PDF table extractor, EditFileOS">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://editfileos.com/tools/pdf-to-excel.html" />
+
+  <!-- Open Graph Social Sharing Tags -->
+  <meta property="og:site_name" content="EditFileOS">
+  <meta property="og:title" content="Convert PDF to Excel &amp; CSV Online Free (.xlsx, .csv) | EditFileOS">
+  <meta property="og:description" content="Extract structured tables and numeric rows from PDF files locally on your device and export clean .xlsx or .csv files.">
+  <meta property="og:url" content="https://editfileos.com/tools/pdf-to-excel.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Unified Stylesheet -->
+  <link rel="stylesheet" href="../css/main.css">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "name": "PDF to Excel / CSV - EditFileOS",
+          "url": "https://editfileos.com/tools/pdf-to-excel.html",
+          "applicationCategory": "UtilityApplication",
+          "operatingSystem": "All",
+          "inLanguage": "en",
+          "description": "Free client-side converter to extract tables and structured text from digital PDFs into .xlsx or .csv inside your browser.",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What kind of PDFs work best with PDF to Excel / CSV?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Digital, text-based PDFs containing selectable text and numeric tables (such as bank statements, invoices, and generated reports) work best. Scanned image-only PDFs require OCR before tabular text can be read."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I export multi-page PDFs into separate Excel sheets?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. When exporting as .xlsx, you can choose between combining all extracted rows into one worksheet or creating separate sheets per page."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are my PDF statements uploaded to a server during extraction?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Text parsing via pdf.js and spreadsheet creation via SheetJS run 100% locally in your browser."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+</head>
+<body data-page="pdf-to-excel" data-base-path="../">
+  <!-- ================= Unified Header ================= -->
+  <header id="site-header"></header>
+
+  <!-- ================= Main Content ================= -->
+  <main class="main-content">
+    <!-- Breadcrumb -->
+    <div class="container breadcrumb-bar">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span aria-hidden="true">/</span>
+        <span class="breadcrumb__current">PDF to Excel / CSV</span>
+      </nav>
+    </div>
+
+    <!-- Tool Hero & Privacy Banner -->
+    <section class="hero hero--compact">
+      <div class="container hero__inner">
+        <h1 class="hero__title">Convert PDF to Excel &amp; CSV</h1>
+        <p class="hero__subtitle">
+          Extract rows, columns, and numeric data from digital PDFs, preview the parsed table, and download as .xlsx or .csv.
+        </p>
+
+        <div class="privacy-banner" role="note" aria-label="Privacy Notice">
+          <svg class="privacy-banner__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            <path d="m9 12 2 2 4-4"></path>
+          </svg>
+          <span>Tables and text are extracted locally in your browser without uploading files to any server</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PDF to Excel / CSV Tool Card ================= -->
+    <section id="pdf-to-excel-tool" class="tool-section" aria-label="PDF to Excel / CSV Workspace">
+      <div class="container">
+        <div class="tool-card">
+          <!-- Scanned vs Digital PDF Notice -->
+          <div class="info-notice" role="note">
+            <svg class="info-notice__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="16" x2="12" y2="12"></line>
+              <line x1="12" y1="8" x2="12.01" y2="8"></line>
+            </svg>
+            <div>
+              <strong>Note for Digital PDFs:</strong> This tool is built for digital PDF documents containing selectable text and numeric tables (invoices, reports, statements). Scanned or image-only PDFs do not contain selectable text layers and require OCR or manual text copying first.
+            </div>
+          </div>
+
+          <!-- Drop Zone -->
+          <div
+            id="dropZone"
+            class="drop-zone"
+            role="button"
+            tabindex="0"
+            aria-label="Drag and drop a PDF file here or click to select from your device"
+          >
+            <input
+              type="file"
+              id="fileInput"
+              class="drop-zone__input"
+              accept="application/pdf,.pdf"
+              aria-hidden="true"
+              tabindex="-1"
+            >
+            <div class="drop-zone__icon" aria-hidden="true">
+              <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                <line x1="3" y1="9" x2="21" y2="9"></line>
+                <line x1="3" y1="15" x2="21" y2="15"></line>
+                <line x1="9" y1="3" x2="9" y2="21"></line>
+                <line x1="15" y1="3" x2="15" y2="21"></line>
+              </svg>
+            </div>
+            <h2 class="drop-zone__title">Drag &amp; drop a PDF file here, or click to select</h2>
+            <p class="drop-zone__subtitle">Reads digital PDF tables locally and prepares clean Excel (.xlsx) or CSV exports</p>
+            <span class="drop-zone__btn">Select PDF File</span>
+          </div>
+
+          <!-- Active Workspace -->
+          <div id="pdfExcelWorkspace" class="pdf-workspace" hidden>
+            <div class="pdf-file-banner">
+              <div class="pdf-file-banner__meta">
+                <span class="pdf-file-banner__icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                  </svg>
+                </span>
+                <div>
+                  <h2 id="pdfFileName" class="pdf-file-banner__title"></h2>
+                  <div class="pdf-file-banner__details">
+                    <span id="pdfFileSize" class="summary-stats__pill" dir="ltr"></span>
+                    <span id="pdfPageCount" class="summary-stats__pill summary-stats__savings"></span>
+                  </div>
+                </div>
+              </div>
+              <button type="button" id="changeFileBtn" class="btn btn--ghost">Choose Another File</button>
+            </div>
+
+            <!-- Extraction & Export Options -->
+            <div class="controls-panel" style="display:block; background:#f8fafc; border-radius:12px; padding:16px 20px;">
+              <div class="controls-grid">
+                <div class="control-group">
+                  <label for="exportFormatSelect" class="control-label">Export Format</label>
+                  <select id="exportFormatSelect" class="select-input">
+                    <option value="xlsx" selected>Excel Workbook (.xlsx)</option>
+                    <option value="csv">Comma-Separated Values (.csv)</option>
+                  </select>
+                </div>
+
+                <div class="control-group">
+                  <label for="sheetModeSelect" class="control-label">Excel Worksheet Layout</label>
+                  <select id="sheetModeSelect" class="select-input">
+                    <option value="single" selected>Single Combined Worksheet</option>
+                    <option value="per-page">Separate Worksheet per PDF Page (.xlsx)</option>
+                  </select>
+                </div>
+
+                <div class="control-group">
+                  <label for="pageRangeInput" class="control-label">Pages to Extract (Optional)</label>
+                  <input
+                    type="text"
+                    id="pageRangeInput"
+                    class="text-input"
+                    dir="ltr"
+                    placeholder="Leave blank for all pages or e.g. 1-3, 5"
+                    autocomplete="off"
+                  >
+                </div>
+              </div>
+
+              <p id="rangeFeedback" class="range-feedback" aria-live="polite" style="margin-top:10px;"></p>
+
+              <div class="pages-toolbar__actions" style="margin-top:14px;">
+                <button type="button" id="extractBtn" class="btn btn--secondary">
+                  Re-Extract Preview
+                </button>
+                <button type="button" id="downloadSpreadsheetBtn" class="btn btn--primary" disabled>
+                  Download Excel / CSV
+                </button>
+              </div>
+            </div>
+
+            <!-- Table Preview -->
+            <div>
+              <div class="table-preview-meta">
+                <span id="tablePreviewMeta" class="summary-stats__pill">Ready to extract...</span>
+              </div>
+              <div class="table-preview-wrap" role="region" aria-label="Extracted PDF data preview" tabindex="0">
+                <table id="previewTable" class="data-preview-table"></table>
+              </div>
+            </div>
+
+            <!-- Result Banner -->
+            <div id="pdfExcelResultBanner" class="result-banner" hidden aria-live="polite">
+              <p id="pdfExcelResultInfo" class="result-banner__text"></p>
+              <button type="button" id="downloadAgainBtn" class="btn btn--success">
+                Download File Again
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SEO Guide & FAQ Section ================= -->
+    <section class="seo-section" aria-label="How to Convert PDF to Excel and CSV and FAQ">
+      <div class="container">
+        <div class="features-block">
+          <h2 class="section-title">How to Convert a PDF to Excel or CSV on EditFileOS</h2>
+          <p class="section-intro">
+            Pull structured rows and column-aligned tables directly out of digital PDFs using X/Y coordinate grouping, inspect them live, and export ready-to-edit spreadsheets.
+          </p>
+
+          <div class="features-grid">
+            <article class="feature-card">
+              <span class="feature-card__badge">1</span>
+              <h3 class="feature-card__title">Upload a Digital PDF</h3>
+              <p class="feature-card__desc">Select any PDF containing selectable text or numeric tables to scan its rows immediately.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-card__badge">2</span>
+              <h3 class="feature-card__title">Inspect Table Preview</h3>
+              <p class="feature-card__desc">Review extracted rows and columns in the preview table, or narrow down specific PDF pages.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-card__badge">3</span>
+              <h3 class="feature-card__title">Export .xlsx or .csv</h3>
+              <p class="feature-card__desc">Pick Excel (.xlsx) or CSV (.csv) format and download your structured spreadsheet immediately.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="faq-block">
+          <h2 class="section-title">Frequently Asked Questions About PDF to Excel / CSV</h2>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary class="faq-item__question">Does this work on scanned image PDFs?</summary>
+              <p class="faq-item__answer">
+                No. Scanned PDFs are stored as flat images without a selectable text layer, so coordinate-based extraction cannot read cells directly without OCR first.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-item__question">How does EditFileOS detect columns inside a PDF?</summary>
+              <p class="faq-item__answer">
+                The parser reads each text span's exact vertical (Y) and horizontal (X) coordinates from pdf.js, groups aligned lines into rows, and maps column gaps across the page.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-item__question">Are financial statements or reports kept private?</summary>
+              <p class="faq-item__answer">
+                Yes. Extraction runs 100% inside your browser using client-side libraries — your documents never leave your device.
+              </p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= Unified Footer ================= -->
+  <footer id="site-footer"></footer>
+
+  <!-- Client-side PDF & Spreadsheet Libraries via CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js" defer></script>
+  <script src="../js/shared.js" defer></script>
+  <script src="pdf-to-excel.js" defer></script>
+</body>
+</html>

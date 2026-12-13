@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <!-- Character Encoding & Responsive Viewport -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Meta Tags for Excel / CSV to PDF -->
+  <title>Convert Excel &amp; CSV to PDF Online Free (.xlsx, .xls, .csv) | EditFileOS</title>
+  <meta name="description" content="Convert Excel (.xlsx, .xls) and CSV spreadsheets into cleanly formatted PDF tables inside your browser with EditFileOS — preview sheets, set orientation and font size, zero uploads.">
+  <meta name="keywords" content="Excel to PDF, CSV to PDF, xlsx to PDF, xls to PDF, spreadsheet to PDF converter, EditFileOS">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://editfileos.com/tools/excel-to-pdf.html" />
+
+  <!-- Open Graph Social Sharing Tags -->
+  <meta property="og:site_name" content="EditFileOS">
+  <meta property="og:title" content="Convert Excel &amp; CSV to PDF Online Free (.xlsx, .xls, .csv) | EditFileOS">
+  <meta property="og:description" content="Preview Excel workbooks and CSV spreadsheets and export clean, print-ready PDF tables locally on your device without server uploads.">
+  <meta property="og:url" content="https://editfileos.com/tools/excel-to-pdf.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Unified Stylesheet -->
+  <link rel="stylesheet" href="../css/main.css">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "name": "Excel / CSV to PDF - EditFileOS",
+          "url": "https://editfileos.com/tools/excel-to-pdf.html",
+          "applicationCategory": "UtilityApplication",
+          "operatingSystem": "All",
+          "inLanguage": "en",
+          "description": "Free client-side converter to transform .xlsx, .xls, and .csv files into formatted PDF tables directly inside your browser.",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Which spreadsheet formats can I convert to PDF?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You can convert Microsoft Excel (.xlsx and .xls) workbooks with multiple worksheets as well as comma-separated (.csv) files."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are my financial spreadsheets or CSV data uploaded to a server?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Parsing with SheetJS and PDF rendering with jsPDF run 100% locally inside your browser — your files never leave your device."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I fit wide tables with many columns cleanly onto a PDF page?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Select Landscape orientation and choose a smaller font size (8pt or 9pt) before clicking Convert & Download PDF so columns wrap neatly without clipping."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+</head>
+<body data-page="excel-to-pdf" data-base-path="../">
+  <!-- ================= Unified Header ================= -->
+  <header id="site-header"></header>
+
+  <!-- ================= Main Content ================= -->
+  <main class="main-content">
+    <!-- Breadcrumb -->
+    <div class="container breadcrumb-bar">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span aria-hidden="true">/</span>
+        <span class="breadcrumb__current">Excel / CSV to PDF</span>
+      </nav>
+    </div>
+
+    <!-- Tool Hero & Privacy Banner -->
+    <section class="hero hero--compact">
+      <div class="container hero__inner">
+        <h1 class="hero__title">Convert Excel &amp; CSV to PDF</h1>
+        <p class="hero__subtitle">
+          Upload .xlsx, .xls, or .csv files, inspect a clean table preview, choose worksheet, page orientation, and font size, and download a formatted PDF.
+        </p>
+
+        <div class="privacy-banner" role="note" aria-label="Privacy Notice">
+          <svg class="privacy-banner__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            <path d="m9 12 2 2 4-4"></path>
+          </svg>
+          <span>Spreadsheets are parsed and converted locally inside your browser — zero server uploads</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Excel / CSV to PDF Tool Card ================= -->
+    <section id="excel-to-pdf-tool" class="tool-section" aria-label="Excel / CSV to PDF Workspace">
+      <div class="container">
+        <div class="tool-card">
+          <!-- Drop Zone -->
+          <div
+            id="dropZone"
+            class="drop-zone"
+            role="button"
+            tabindex="0"
+            aria-label="Drag and drop an Excel or CSV file here or click to browse"
+          >
+            <input
+              type="file"
+              id="fileInput"
+              class="drop-zone__input"
+              accept=".xlsx,.xls,.csv,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/vnd.ms-excel,text/csv"
+              aria-hidden="true"
+              tabindex="-1"
+            >
+            <div class="drop-zone__icon" aria-hidden="true">
+              <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <path d="M8 13h8"></path>
+                <path d="M8 17h8"></path>
+                <path d="M10 9H8"></path>
+              </svg>
+            </div>
+            <h2 class="drop-zone__title">Drag &amp; drop an Excel or CSV file here, or click to select</h2>
+            <p class="drop-zone__subtitle">Supports .xlsx, .xls, and .csv — instant table preview and clean PDF export</p>
+            <span class="drop-zone__btn">Select Spreadsheet File</span>
+          </div>
+
+          <!-- Active Workspace -->
+          <div id="excelWorkspace" class="pdf-workspace" hidden>
+            <div class="pdf-file-banner">
+              <div class="pdf-file-banner__meta">
+                <span class="pdf-file-banner__icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                  </svg>
+                </span>
+                <div>
+                  <h2 id="spreadsheetFileName" class="pdf-file-banner__title"></h2>
+                  <div class="pdf-file-banner__details">
+                    <span id="spreadsheetFileSize" class="summary-stats__pill" dir="ltr"></span>
+                    <span id="spreadsheetSheetCount" class="summary-stats__pill summary-stats__savings"></span>
+                  </div>
+                </div>
+              </div>
+              <button type="button" id="changeFileBtn" class="btn btn--ghost">Choose Another File</button>
+            </div>
+
+            <!-- Export Settings -->
+            <div class="controls-panel" style="display:block; background:#f8fafc; border-radius:12px; padding:16px 20px;">
+              <div class="controls-grid">
+                <div class="control-group">
+                  <label for="sheetSelect" class="control-label">Worksheet (Sheet)</label>
+                  <select id="sheetSelect" class="select-input"></select>
+                </div>
+
+                <div class="control-group">
+                  <label for="orientationSelect" class="control-label">Page Orientation</label>
+                  <select id="orientationSelect" class="select-input">
+                    <option value="landscape" selected>Landscape (Best for wide tables)</option>
+                    <option value="portrait">Portrait (Standard vertical page)</option>
+                  </select>
+                </div>
+
+                <div class="control-group">
+                  <label for="fontSizeSelect" class="control-label">Table Font Size</label>
+                  <select id="fontSizeSelect" class="select-input">
+                    <option value="8">Compact (8 pt)</option>
+                    <option value="9" selected>Balanced (9 pt — Recommended)</option>
+                    <option value="10">Readable (10 pt)</option>
+                    <option value="12">Large (12 pt)</option>
+                  </select>
+                </div>
+
+                <div class="control-group">
+                  <label for="paperSizeSelect" class="control-label">Paper Size</label>
+                  <select id="paperSizeSelect" class="select-input">
+                    <option value="a4" selected>A4</option>
+                    <option value="letter">US Letter</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="pages-toolbar__actions" style="margin-top:16px;">
+                <button type="button" id="exportPdfBtn" class="btn btn--primary" disabled>
+                  Convert &amp; Download PDF
+                </button>
+              </div>
+            </div>
+
+            <!-- Table Preview -->
+            <div>
+              <div class="table-preview-meta">
+                <span id="tablePreviewMeta" class="summary-stats__pill">Loading preview...</span>
+              </div>
+              <div class="table-preview-wrap" role="region" aria-label="Spreadsheet data preview" tabindex="0">
+                <table id="previewTable" class="data-preview-table"></table>
+              </div>
+            </div>
+
+            <!-- Result Banner -->
+            <div id="excelResultBanner" class="result-banner" hidden aria-live="polite">
+              <p id="excelResultInfo" class="result-banner__text"></p>
+              <button type="button" id="downloadExcelPdfBtn" class="btn btn--success">
+                Download PDF Again
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SEO Guide & FAQ Section ================= -->
+    <section class="seo-section" aria-label="How to Convert Excel and CSV to PDF and FAQ">
+      <div class="container">
+        <div class="features-block">
+          <h2 class="section-title">How to Convert Excel or CSV to PDF on EditFileOS</h2>
+          <p class="section-intro">
+            Turn financial reports, inventory sheets, and CSV exports into clean, paginated PDF tables directly inside your browser with complete data privacy.
+          </p>
+
+          <div class="features-grid">
+            <article class="feature-card">
+              <span class="feature-card__badge">1</span>
+              <h3 class="feature-card__title">Upload .xlsx, .xls, or .csv</h3>
+              <p class="feature-card__desc">Select or drop your spreadsheet to parse all worksheets locally in seconds.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-card__badge">2</span>
+              <h3 class="feature-card__title">Preview &amp; Pick Layout</h3>
+              <p class="feature-card__desc">Choose the worksheet to export, pick Portrait or Landscape orientation, and set table font size.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-card__badge">3</span>
+              <h3 class="feature-card__title">Export Formatted PDF</h3>
+              <p class="feature-card__desc">Click Convert &amp; Download PDF to get a crisp multi-page PDF with repeating headers.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="faq-block">
+          <h2 class="section-title">Frequently Asked Questions About Excel / CSV to PDF</h2>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary class="faq-item__question">Which spreadsheet formats are supported?</summary>
+              <p class="faq-item__answer">
+                EditFileOS supports modern Excel workbooks (<strong>.xlsx</strong>), legacy Excel files (<strong>.xls</strong>), and UTF-8 comma-separated value files (<strong>.csv</strong>).
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-item__question">Is my spreadsheet data ever sent to an external server?</summary>
+              <p class="faq-item__answer">
+                No. All file parsing and PDF table layout happen 100% client-side inside your web browser.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-item__question">What if my worksheet has thousands of rows?</summary>
+              <p class="faq-item__answer">
+                The preview shows up to the first 100 rows to keep the browser snappy, while the exported PDF automatically includes every row and column across paginated pages.
+              </p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= Unified Footer ================= -->
+  <footer id="site-footer"></footer>
+
+  <!-- Client-side Spreadsheet & PDF Libraries via CDN (strict order: jsPDF before AutoTable) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.25/jspdf.plugin.autotable.min.js" defer></script>
+  <script src="../js/shared.js" defer></script>
+  <script src="excel-to-pdf.js" defer></script>
+</body>
+</html>
