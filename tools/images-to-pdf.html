@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <!-- Character Encoding & Responsive Viewport -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Meta Tags for Images to PDF -->
+  <title>Convert Images to PDF Online Free &amp; Reorder | EditFileOS</title>
+  <meta name="description" content="Convert JPG, PNG, and WebP images into a single PDF document with drag-and-drop ordering, custom page sizes, and margins inside your browser on EditFileOS.">
+  <meta name="keywords" content="images to PDF, JPG to PDF, PNG to PDF, combine images into PDF, EditFileOS">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://editfileos.com/tools/images-to-pdf.html" />
+
+  <!-- Open Graph Social Sharing Tags -->
+  <meta property="og:site_name" content="EditFileOS">
+  <meta property="og:title" content="Convert Images to PDF Online Free &amp; Reorder | EditFileOS">
+  <meta property="og:description" content="Combine multiple images into a single well-formatted PDF locally on your device with full privacy.">
+  <meta property="og:url" content="https://editfileos.com/tools/images-to-pdf.html">
+  <meta property="og:image" content="https://editfileos.com/assets/logo.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="../assets/logo-icon.png">
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Unified Stylesheet -->
+  <link rel="stylesheet" href="../css/main.css">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "name": "Images to PDF - EditFileOS",
+          "url": "https://editfileos.com/tools/images-to-pdf.html",
+          "applicationCategory": "UtilityApplication",
+          "operatingSystem": "All",
+          "inLanguage": "en",
+          "description": "Free browser-based tool to convert JPG, PNG, and WebP images into a single ordered PDF with custom page sizes and margins.",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Which image formats can be converted to PDF?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The tool accepts JPG, JPEG, PNG, and WebP images, and lets you mix any of them into a single PDF document."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I reorder the images before creating the PDF?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Drag rows directly or use the ↑ and ↓ arrow buttons beside each image before clicking Create & Download PDF."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do my personal photos stay private on my device?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. PDF generation runs 100% locally inside your browser without uploading any image to an external server."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+</head>
+<body data-page="images-to-pdf" data-base-path="../">
+  <!-- ================= Unified Header ================= -->
+  <header id="site-header"></header>
+
+  <!-- ================= Main Content ================= -->
+  <main class="main-content">
+    <!-- Breadcrumb -->
+    <div class="container breadcrumb-bar">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span aria-hidden="true">/</span>
+        <span class="breadcrumb__current">Images to PDF</span>
+      </nav>
+    </div>
+
+    <!-- Tool Hero & Privacy Banner -->
+    <section class="hero hero--compact">
+      <div class="container hero__inner">
+        <h1 class="hero__title">Convert Images to a Single PDF</h1>
+        <p class="hero__subtitle">
+          Combine JPG, PNG, and WebP images into an organized PDF document with custom sorting, page size, and margins.
+        </p>
+
+        <div class="privacy-banner" role="note" aria-label="Privacy Notice">
+          <svg class="privacy-banner__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            <path d="m9 12 2 2 4-4"></path>
+          </svg>
+          <span>Your images are converted to PDF locally inside your browser — zero files are uploaded</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Images to PDF Tool Card ================= -->
+    <section id="images-to-pdf-tool" class="tool-section" aria-label="Images to PDF Workspace">
+      <div class="container">
+        <div class="tool-card">
+          <!-- Drop Zone -->
+          <div
+            id="dropZone"
+            class="drop-zone"
+            role="button"
+            tabindex="0"
+            aria-label="Drag and drop images here or click to select from your device"
+          >
+            <input
+              type="file"
+              id="fileInput"
+              class="drop-zone__input"
+              accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp"
+              multiple
+              aria-hidden="true"
+              tabindex="-1"
+            >
+            <div class="drop-zone__icon" aria-hidden="true">
+              <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="12" height="14" rx="2"></rect>
+                <path d="M9 17v2a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"></path>
+              </svg>
+            </div>
+            <h2 class="drop-zone__title">Drag &amp; drop images here, or click to select multiple files</h2>
+            <p class="drop-zone__subtitle">Supports JPG, PNG, and WebP — sort pages and export as one PDF</p>
+            <span class="drop-zone__btn">Select Images</span>
+          </div>
+
+          <!-- Active Workspace -->
+          <div id="imagesWorkspace" class="pdf-workspace" hidden>
+            <div class="controls-panel" style="display:block; background:#f8fafc; border-radius:12px; padding:16px 20px;">
+              <div class="controls-grid">
+                <div class="control-group">
+                  <label for="pageSizeSelect" class="control-label">PDF Page Size</label>
+                  <select id="pageSizeSelect" class="select-input">
+                    <option value="fit" selected>Auto-fit each image's dimensions</option>
+                    <option value="a4-portrait">A4 Portrait (Documents &amp; reports)</option>
+                    <option value="a4-landscape">A4 Landscape (Slides &amp; certificates)</option>
+                    <option value="letter">US Letter</option>
+                  </select>
+                </div>
+
+                <div class="control-group">
+                  <label for="marginSelect" class="control-label">Page Margin</label>
+                  <select id="marginSelect" class="select-input">
+                    <option value="0">No margin (Edge to edge)</option>
+                    <option value="20" selected>Small margin (Print-friendly)</option>
+                    <option value="40">Wide margin (Classic frame)</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- Queue Header -->
+            <div class="queue-header">
+              <p class="queue-header__title">
+                Selected images (<span id="imagesCount">0</span>) — drag or use arrows to reorder
+              </p>
+              <div class="queue-header__actions">
+                <button type="button" id="addMoreImagesBtn" class="btn btn--secondary btn--sm">
+                  + Add More Images
+                </button>
+                <button type="button" id="clearImagesBtn" class="btn btn--ghost btn--sm">
+                  Clear List
+                </button>
+              </div>
+            </div>
+
+            <!-- Sortable Image List -->
+            <ul id="imagesQueue" class="pdf-list" aria-label="Image order inside PDF"></ul>
+
+            <!-- Generate PDF Button -->
+            <div class="merge-actions">
+              <button type="button" id="createPdfBtn" class="btn btn--primary" disabled>
+                Create &amp; Download PDF
+              </button>
+            </div>
+
+            <!-- Result Banner -->
+            <div id="pdfResultBanner" class="result-banner" hidden aria-live="polite">
+              <p id="pdfResultInfo" class="result-banner__text"></p>
+              <button type="button" id="downloadPdfBtn" class="btn btn--success">
+                Download PDF Again
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SEO Guide & FAQ Section ================= -->
+    <section class="seo-section" aria-label="How to Convert Images to PDF and FAQ">
+      <div class="container">
+        <div class="features-block">
+          <h2 class="section-title">How to Convert Images into a PDF on EditFileOS</h2>
+          <p class="section-intro">
+            Turn photo sets, scanned receipts, ID documents, or assignments into a clean, single PDF with customizable page sizes and margins directly inside your browser.
+          </p>
+
+          <div class="features-grid">
+            <article class="feature-card">
+              <span class="feature-card__badge">1</span>
+              <h3 class="feature-card__title">Select or Drop Images</h3>
+              <p class="feature-card__desc">Add one image or dozens at once in JPG, PNG, or WebP format.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-card__badge">2</span>
+              <h3 class="feature-card__title">Order &amp; Set Page Layout</h3>
+              <p class="feature-card__desc">Drag images into order, pick A4 or Auto-fit sizing, and select your preferred margin width.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-card__badge">3</span>
+              <h3 class="feature-card__title">Generate &amp; Save PDF</h3>
+              <p class="feature-card__desc">Click Create &amp; Download PDF to save your multi-page PDF ready to share or print.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="faq-block">
+          <h2 class="section-title">Frequently Asked Questions About Images to PDF</h2>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary class="faq-item__question">Does this tool support WebP and transparent PNG images?</summary>
+              <p class="faq-item__answer">
+                Yes. JPG, PNG, and WebP images are cleanly embedded at crisp resolution for universal PDF viewer compatibility.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-item__question">What is the difference between "Auto-fit" and "A4" page size?</summary>
+              <p class="faq-item__answer">
+                <strong>Auto-fit</strong> sizes every PDF page to match each image's exact aspect ratio (great for screen reading), while <strong>A4</strong> standardizes all pages for clean paper printing.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-item__question">Are my images uploaded to any server?</summary>
+              <p class="faq-item__answer">
+                No. PDF creation runs entirely inside your browser on your computer or phone without transmitting files online.
+              </p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= Unified Footer ================= -->
+  <footer id="site-footer"></footer>
+
+  <!-- pdf-lib via CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js" integrity="sha384-weMABwrltA6jWR8DDe9Jp5blk+tZQh7ugpCsF3JwSA53WZM9/14PjS5LAJNHNjAI" crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
+  <script src="../js/shared.js" defer></script>
+  <script src="images-to-pdf.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,1148 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <!-- Character Encoding & Cross-Device Responsive Viewport (Windows, Android, iOS) -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#0f172a">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="PDF Studio">
+  <meta name="format-detection" content="telephone=no">
+
+  <!-- SEO Meta Tags for Homepage (EditFileOS — PDF Studio Workspace) -->
+  <title>EditFileOS — Free Private PDF Studio, Reader &amp; Annotation Workspace</title>
+  <meta name="application-name" content="EditFileOS">
+  <meta name="description" content="EditFileOS is a free, 100% private in-browser PDF Studio workspace. Read PDFs at up to 1000% HD zoom, type resizable text anywhere, draw with stylus ink or shapes, highlight, search (Ctrl+F), star &amp; name pages, and study in Dark Eye-Care or Focus Mode with zero server uploads.">
+  <meta name="keywords" content="EditFileOS, editfileos, EditFileOS PDF Studio, PDF Studio, private PDF reader, PDF annotator, write on PDF, draw on PDF, highlight PDF, shapes on PDF, search PDF, dark mode PDF reader, focus mode PDF, client-side PDF tools">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://editfileos.com/" />
+
+  <!-- Open Graph Social Sharing Tags -->
+  <meta property="og:site_name" content="EditFileOS">
+  <meta property="og:title" content="EditFileOS — Free Private PDF Studio, Reader &amp; Annotation Workspace">
+  <meta property="og:description" content="Open PDFs in tabs, type resizable text, draw with pen or shapes, highlight, search, star &amp; name pages, and study in Dark or Focus Mode — 100% locally in your browser.">
+  <meta property="og:url" content="https://editfileos.com/">
+  <meta property="og:image" content="https://editfileos.com/assets/logo.jpg">
+  <meta property="og:image:alt" content="EditFileOS PDF Studio — Private In-Browser PDF Workspace">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter / X Card Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="EditFileOS — Free Private PDF Studio, Reader &amp; Annotation Workspace">
+  <meta name="twitter:description" content="Read, annotate, type, draw shapes, search, and bookmark PDFs 100% locally in your browser with zero uploads.">
+  <meta name="twitter:image" content="https://editfileos.com/assets/logo.jpg">
+  <meta name="twitter:image:alt" content="EditFileOS PDF Studio">
+
+  <!-- Favicons (1:1 square multiples of 48px + /favicon.ico + Apple Touch Icon + PWA Manifest) -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="144x144" href="/assets/favicon-144x144.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicon-512x512.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+
+  <!-- Google Fonts: Inter + CDN Preconnect for instant on-demand PDF libs -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Unified Stylesheet + Dedicated PDF Studio Styles -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/pdf-studio.css">
+
+  <!-- Structured Data (JSON-LD): Brand Entity (WebSite + Organization) & WebApplication -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://editfileos.com/#website",
+          "name": "EditFileOS",
+          "alternateName": ["editfileos", "EditFileOS PDF Studio"],
+          "url": "https://editfileos.com/",
+          "inLanguage": "en",
+          "publisher": {
+            "@id": "https://editfileos.com/#organization"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://editfileos.com/#organization",
+          "name": "EditFileOS",
+          "alternateName": ["editfileos", "EditFileOS PDF Studio"],
+          "url": "https://editfileos.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://editfileos.com/assets/favicon-512x512.png",
+            "width": 512,
+            "height": 512
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "@id": "https://editfileos.com/#app",
+          "name": "EditFileOS PDF Studio",
+          "alternateName": "PDF Studio by EditFileOS",
+          "url": "https://editfileos.com/",
+          "applicationCategory": "ProductivityApplication",
+          "operatingSystem": "All",
+          "inLanguage": "en",
+          "image": "https://editfileos.com/assets/logo.jpg",
+          "description": "Free 100% client-side PDF reading and annotation workspace with multi-document tabs, ultra-HD 1000% zoom, keyboard text with corner resizing, vector pen, shapes, highlighter, in-PDF search, named page bookmarks, Dark Eye-Care mode, Focus Mode, IndexedDB auto-save, and embedded PDF export.",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        }
+      ]
+    }
+  </script>
+</head>
+<body class="studio-page" data-page="home" data-base-path="">
+  <!-- ================= Full-Screen PDF Studio App ================= -->
+  <div id="studioApp" class="studio-app" data-active-tool="select">
+    <!-- Hidden multi-file PDF input -->
+    <input
+      type="file"
+      id="studioFileInput"
+      class="drop-zone__input"
+      accept="application/pdf,.pdf"
+      multiple
+      aria-hidden="true"
+      tabindex="-1"
+    >
+
+    <!-- ========== Row 1: Dedicated App Header (brand, document tabs, quick tools) ========== -->
+    <header class="studio-appbar" aria-label="PDF Studio application header">
+      <a href="index.html" class="studio-appbar__brand" aria-label="PDF Studio by EditFileOS - Home">
+        <img src="assets/logo-icon.png" alt="EditFileOS logo" width="30" height="30" class="studio-appbar__logo">
+        <span class="studio-appbar__name">
+          <span class="studio-appbar__product">PDF Studio</span>
+          <span class="studio-appbar__by">by EditFile<span class="brand__accent">OS</span></span>
+        </span>
+      </a>
+
+      <!-- Home Button & Document Switcher Tabs -->
+      <nav class="studio-tabs" aria-label="Home and open documents">
+        <button
+          type="button"
+          id="homeTabBtn"
+          class="studio-tab-recent is-active"
+          role="tab"
+          aria-selected="true"
+          title="Home &amp; Recent Files"
+        >
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 10.5L12 3l9 7.5"></path>
+            <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"></path>
+          </svg>
+          <span>Home</span>
+          <span id="recentCountBadge" class="studio-tab-recent__count" hidden>0</span>
+        </button>
+        <div id="docTabs" class="studio-tabs__list" role="tablist" aria-label="Open PDF documents"></div>
+        <button type="button" id="newTabBtn" class="studio-tabs__add" title="Open PDF in a new tab (Ctrl+O)" aria-label="Open PDF in a new tab">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="12" y1="5" x2="12" y2="19"></line>
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+          </svg>
+        </button>
+      </nav>
+    </header>
+
+    <!-- ========== Row 2: Document Toolbar (info, navigation, zoom, history, export) ========== -->
+    <div id="studioToolbar" class="studio-toolbar" role="toolbar" aria-label="Document controls">
+      <div class="studio-toolbar__group studio-toolbar__group--left">
+        <button
+          type="button"
+          id="toggleSidebarBtn"
+          class="studio-icon-btn"
+          title="Toggle page thumbnails"
+          aria-label="Toggle page thumbnails"
+          aria-expanded="true"
+          aria-controls="studioSidebar"
+          disabled
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+            <line x1="9" y1="3" x2="9" y2="21"></line>
+          </svg>
+        </button>
+
+        <div class="studio-doc-meta" id="docMeta" hidden>
+          <span id="docInfo" class="studio-doc-info">0 pages · 0 KB</span>
+          <span id="saveStatus" class="studio-save-pill" aria-live="polite">Saved locally</span>
+        </div>
+      </div>
+
+      <div class="studio-toolbar__group studio-toolbar__group--center">
+        <div class="studio-pill-control" aria-label="Page navigation">
+          <button type="button" id="prevPageBtn" class="studio-icon-btn studio-icon-btn--sm" title="Previous page" aria-label="Previous page" disabled>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          </button>
+          <input type="number" id="pageNumInput" class="studio-page-input" min="1" value="1" aria-label="Current page number" disabled>
+          <span class="studio-page-sep">/</span>
+          <span id="pageCountLabel" class="studio-page-total">0</span>
+          <button type="button" id="nextPageBtn" class="studio-icon-btn studio-icon-btn--sm" title="Next page" aria-label="Next page" disabled>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+          </button>
+          <span class="studio-pill-sep" aria-hidden="true"></span>
+          <button type="button" id="bookmarkCurrentPageBtn" class="studio-icon-btn studio-icon-btn--sm studio-bookmark-btn" title="Star &amp; name current page" aria-label="Star current page" aria-pressed="false" disabled>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          </button>
+          <button type="button" id="addPageBtn" class="studio-chip-btn studio-chip-btn--accent" title="Add a new page (Ruled, Blank, or Grid)" aria-label="Add new page" disabled>
+            + Page
+          </button>
+        </div>
+
+        <div class="studio-pill-control" aria-label="Zoom controls">
+          <button type="button" id="zoomOutBtn" class="studio-icon-btn studio-icon-btn--sm" title="Zoom out (-)" aria-label="Zoom out" disabled>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+          </button>
+          <span id="zoomPercent" class="studio-zoom-label">100%</span>
+          <button type="button" id="zoomInBtn" class="studio-icon-btn studio-icon-btn--sm" title="Zoom in (+)" aria-label="Zoom in" disabled>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+          </button>
+          <button type="button" id="fitWidthBtn" class="studio-chip-btn" title="Fit to width" disabled>Fit Width</button>
+          <button type="button" id="fitPageBtn" class="studio-chip-btn" title="Fit to page" disabled>Fit Page</button>
+          <span class="studio-pill-sep" aria-hidden="true"></span>
+          <button type="button" id="searchPdfBtn" class="studio-icon-btn studio-icon-btn--sm" title="Search in PDF (Ctrl+F)" aria-label="Search in PDF" aria-pressed="false" disabled>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          </button>
+          <button type="button" id="themeToggleBtn" class="studio-icon-btn studio-icon-btn--sm" title="Dark / Eye-Care Reading Mode" aria-label="Toggle Dark Reading Mode" aria-pressed="false">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          </button>
+          <button type="button" id="focusModeBtn" class="studio-icon-btn studio-icon-btn--sm" title="Focus Mode — hide toolbars (F)" aria-label="Toggle Focus Mode" aria-pressed="false" disabled>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="studio-toolbar__group studio-toolbar__group--right">
+        <button type="button" id="undoBtn" class="studio-icon-btn" title="Undo (Ctrl+Z)" aria-label="Undo" disabled>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7v6h6"></path><path d="M21 17a9 9 0 0 0-9-9 9 9 0 0 0-6 2.3L3 13"></path></svg>
+        </button>
+        <button type="button" id="redoBtn" class="studio-icon-btn" title="Redo (Ctrl+Y)" aria-label="Redo" disabled>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 7v6h-6"></path><path d="M3 17a9 9 0 0 1 9-9 9 9 0 0 1 6 2.3L21 13"></path></svg>
+        </button>
+        <button type="button" id="clearPageBtn" class="studio-icon-btn studio-icon-btn--danger" title="Clear annotations on current page" aria-label="Clear current page" disabled>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"></path><path d="M10 11v6"></path><path d="M14 11v6"></path><path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"></path></svg>
+        </button>
+        <button type="button" id="exportPdfBtn" class="studio-btn studio-btn--primary" title="Export PDF with embedded annotations" disabled>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+          <span id="exportPdfLabel">Export PDF</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- ========== Studio Body: Thumbnails Sidebar + Viewport ========== -->
+    <main class="studio-body" aria-label="PDF Studio workspace">
+      <aside id="studioSidebar" class="studio-sidebar is-collapsed" aria-label="Document sidebar">
+        <!-- Adobe Acrobat-style 3-Tab Header: All Tools | Pages | Starred -->
+        <div class="studio-sidebar__tabbar" role="tablist" aria-label="Sidebar panels">
+          <button type="button" class="studio-sidebar__tab" data-sidebar-tab="tools" role="tab" aria-selected="false" title="All PDF &amp; Image Tools">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect></svg>
+            <span>Tools</span>
+          </button>
+          <button type="button" class="studio-sidebar__tab is-active" data-sidebar-tab="pages" role="tab" aria-selected="true" title="Page Thumbnails">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+            <span>Pages</span>
+            <span id="sidebarPageCount" class="studio-sidebar__tab-badge">0</span>
+          </button>
+          <button type="button" class="studio-sidebar__tab" data-sidebar-tab="bookmarks" role="tab" aria-selected="false" title="Starred &amp; Named Pages">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <span>Starred</span>
+            <span id="sidebarBookmarkCount" class="studio-sidebar__tab-badge" hidden>0</span>
+          </button>
+          <button type="button" id="closeSidebarBtn" class="studio-sidebar__close" title="Close sidebar" aria-label="Close sidebar">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
+        </div>
+
+        <!-- Pane 1: All Tools (Adobe Acrobat-style colorful vertical list) -->
+        <div id="sidebarToolsPane" class="studio-sidebar__pane" role="tabpanel" hidden>
+          <div class="sidebar-tools">
+            <p class="sidebar-tools__group-title">Document Actions</p>
+            <button type="button" class="sidebar-tool-row sidebar-tool-row--teal" data-sidebar-action="export-pdf">
+              <span class="sidebar-tool-row__icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              </span>
+              <span class="sidebar-tool-row__label">Export a PDF</span>
+            </button>
+            <button type="button" class="sidebar-tool-row sidebar-tool-row--blue" data-sidebar-action="add-page">
+              <span class="sidebar-tool-row__icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="12" y1="18" x2="12" y2="12"></line><line x1="9" y1="15" x2="15" y2="15"></line></svg>
+              </span>
+              <span class="sidebar-tool-row__label">Add New Page</span>
+            </button>
+            <button type="button" class="sidebar-tool-row sidebar-tool-row--emerald" data-sidebar-action="extract">
+              <span class="sidebar-tool-row__icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><path d="M12 18v-6"></path><path d="m9 15 3-3 3 3"></path></svg>
+              </span>
+              <span class="sidebar-tool-row__label">Extract Pages</span>
+            </button>
+            <button type="button" class="sidebar-tool-row sidebar-tool-row--orange" data-sidebar-action="page-png">
+              <span class="sidebar-tool-row__icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+              </span>
+              <span class="sidebar-tool-row__label">Save Page as PNG</span>
+            </button>
+            <button type="button" class="sidebar-tool-row sidebar-tool-row--rose" data-sidebar-action="delete-page">
+              <span class="sidebar-tool-row__icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"></path></svg>
+              </span>
+              <span class="sidebar-tool-row__label">Delete Current Page</span>
+            </button>
+
+            <div class="sidebar-tools__divider" aria-hidden="true"></div>
+            <p class="sidebar-tools__group-title">All Tools</p>
+
+            <a href="tools/merge-pdf.html" class="sidebar-tool-row sidebar-tool-row--amber" target="_blank" rel="noopener noreferrer">
+              <span class="sidebar-tool-row__icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="13" height="15" rx="2"></rect><path d="M4 7H3a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-1"></path></svg>
+              </span>
+              <span class="sidebar-tool-row__label">Combine / Merge PDF</span>
+            </a>
+            <a href="tools/organize-pdf.html" class="sidebar-tool-row sidebar-tool-row--teal" target="_blank" rel="noopener noreferrer">
+              <span class="sidebar-tool-row__icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect></svg>
+              </span>
+              <span class="sidebar-tool-row__label">Organize Pages</span>
+            </a>
+            <a href="tools/extract-pdf-pages.html" class="sidebar-tool-row sidebar-tool-row--emerald" target="_blank" rel="noopener noreferrer">
+              <span class="sidebar-tool-row__icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><path d="M12 18v-6"></path><path d="m9 15 3-3 3 3"></path></svg>
+              </span>
+              <span class="sidebar-tool-row__label">Extract PDF Pages</span>
+            </a>
+            <a href="tools/watermark-pdf.html" class="sidebar-tool-row sidebar-tool-row--rose" target="_blank" rel="noopener noreferrer">
+              <span class="sidebar-tool-row__icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><path d="M8 15l8-4"></path><circle cx="9.5" cy="11.5" r="1"></circle><circle cx="14.5" cy="16.5" r="1"></circle></svg>
+              </span>
+              <span class="sidebar-tool-row__label">Watermark PDF</span>
+            </a>
+            <a href="tools/protect-pdf.html" class="sidebar-tool-row sidebar-tool-row--indigo" target="_blank" rel="noopener noreferrer">
+              <span class="sidebar-tool-row__icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+              </span>
+              <span class="sidebar-tool-row__label">Protect a PDF</span>
+            </a>
+            <a href="tools/compress-image.html" class="sidebar-tool-row sidebar-tool-row--blue" target="_blank" rel="noopener noreferrer">
+              <span class="sidebar-tool-row__icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+              </span>
+              <span class="sidebar-tool-row__label">Compress Images</span>
+            </a>
+            <a href="tools/convert-image.html" class="sidebar-tool-row sidebar-tool-row--cyan" target="_blank" rel="noopener noreferrer">
+              <span class="sidebar-tool-row__icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
+              </span>
+              <span class="sidebar-tool-row__label">Resize &amp; Convert</span>
+            </a>
+            <a href="tools/images-to-pdf.html" class="sidebar-tool-row sidebar-tool-row--orange" target="_blank" rel="noopener noreferrer">
+              <span class="sidebar-tool-row__icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="12" height="14" rx="2"></rect><path d="M9 17v2a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"></path></svg>
+              </span>
+              <span class="sidebar-tool-row__label">Images to PDF</span>
+            </a>
+            <a href="tools/pdf-to-images.html" class="sidebar-tool-row sidebar-tool-row--red" target="_blank" rel="noopener noreferrer">
+              <span class="sidebar-tool-row__icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><circle cx="10" cy="13" r="1.5"></circle><path d="m17 18-3-3-4 4"></path></svg>
+              </span>
+              <span class="sidebar-tool-row__label">PDF to Images</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Pane 2: Page Thumbnails -->
+        <div id="sidebarPagesPane" class="studio-sidebar__pane" role="tabpanel">
+          <div class="studio-sidebar__subheader">
+            <span class="studio-sidebar__title">Page Thumbnails</span>
+            <button type="button" id="sidebarAddPageBtn" class="studio-icon-btn studio-icon-btn--sm" title="Add new page" aria-label="Add new page" disabled>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+            </button>
+          </div>
+          <div id="thumbnailList" class="studio-thumbnails" role="list"></div>
+        </div>
+
+        <!-- Pane 3: Starred / Named Pages (Bookmarks) -->
+        <div id="sidebarBookmarksPane" class="studio-sidebar__pane" role="tabpanel" hidden>
+          <form id="bookmarkAddForm" class="bookmark-form">
+            <div class="bookmark-form__top">
+              <span id="bookmarkCurrentPageLabel" class="bookmark-form__page">Page 1</span>
+              <span class="bookmark-form__hint">Name to remember</span>
+            </div>
+            <div class="bookmark-form__row">
+              <input
+                type="text"
+                id="bookmarkNameInput"
+                class="bookmark-form__input"
+                dir="auto"
+                maxlength="80"
+                autocomplete="off"
+                placeholder="e.g. قاعدة مهمة، ملخص…"
+                aria-label="Bookmark title for current page"
+              >
+              <button type="submit" id="bookmarkSaveBtn" class="bookmark-form__btn" title="Star &amp; save page name">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <span>Save</span>
+              </button>
+            </div>
+          </form>
+
+          <div id="bookmarkList" class="bookmark-list" role="list" aria-label="Starred pages"></div>
+
+          <div id="bookmarkEmpty" class="bookmark-empty">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <p class="bookmark-empty__title">No starred pages yet</p>
+            <p class="bookmark-empty__desc">Give important pages a custom name above so you can jump back to them anytime.</p>
+          </div>
+        </div>
+      </aside>
+
+      <section id="studioViewport" class="studio-viewport" aria-label="PDF Studio workspace">
+        <!-- ========== Adobe Acrobat-Inspired Home / Start View ========== -->
+        <div id="homeView" class="home-workspace" aria-label="PDF Studio Home">
+          <!-- Left Navigation Rail (Windows Explorer / Acrobat-style) -->
+          <aside id="homeRail" class="home-rail" aria-label="Workspace navigation">
+            <nav class="home-rail__nav">
+              <!-- Group 1: Quick Access -->
+              <div class="home-rail__section-head">
+                <span class="home-rail__section-title">Quick Access</span>
+              </div>
+              <button type="button" class="home-rail__item is-active" data-section="recent" aria-current="page">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><polyline points="12 7 12 12 15 14"></polyline></svg>
+                <span>Recent</span>
+                <span id="railRecentCount" class="home-rail__count" hidden>0</span>
+              </button>
+              <button type="button" class="home-rail__item" data-section="starred">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <span>Starred</span>
+                <span id="railStarredCount" class="home-rail__count" hidden>0</span>
+              </button>
+              <button type="button" class="home-rail__item" data-section="notes">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>
+                <span>Notes</span>
+                <span id="railNotesCount" class="home-rail__count" hidden>0</span>
+              </button>
+
+              <div class="home-rail__divider" aria-hidden="true"></div>
+
+              <!-- Group 2: My Files & Nested Folders Tree -->
+              <div class="home-rail__section-head">
+                <span class="home-rail__section-title">My Files</span>
+                <button
+                  type="button"
+                  id="newFolderRailBtn"
+                  class="home-rail__add-btn"
+                  title="Create New Folder"
+                  aria-label="Create New Folder"
+                >
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+                    <line x1="12" y1="11" x2="12" y2="17"></line>
+                    <line x1="9" y1="14" x2="15" y2="14"></line>
+                  </svg>
+                </button>
+              </div>
+              <button type="button" class="home-rail__item" data-section="files">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+                <span>All Files</span>
+                <span id="railFilesCount" class="home-rail__count" hidden>0</span>
+              </button>
+              <div id="railFoldersList" class="home-rail__folders" role="list" aria-label="Folders tree"></div>
+            </nav>
+
+            <!-- Pinned Bottom Action + Privacy Badge -->
+            <div class="home-rail__footer">
+              <button type="button" id="railBrowseBtn" class="home-rail__browse-btn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+                <span>Browse Device</span>
+              </button>
+              <div class="home-rail__privacy">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+                <span>100% local · Zero uploads</span>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Center Main Area: Primary PDF Actions + Recent Grid Centerpiece + Subtle Bottom Tools -->
+          <div class="home-main">
+            <!-- Primary Workspace Actions Strip -->
+            <div class="home-quickbar" aria-label="Primary workspace actions">
+              <button type="button" id="quickOpenPdfBtn" class="home-quickchip home-quickchip--primary">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="12" y1="18" x2="12" y2="12"></line><line x1="9" y1="15" x2="15" y2="15"></line></svg>
+                <span>Open PDF</span>
+              </button>
+              <button type="button" id="quickNewNoteBtn" class="home-quickchip home-quickchip--note">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>
+                <span>New Blank Note</span>
+              </button>
+              <button type="button" id="quickNewFolderBtn" class="home-quickchip home-quickchip--folder" title="Create a new folder to organize files">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path><line x1="12" y1="11" x2="12" y2="17"></line><line x1="9" y1="14" x2="15" y2="14"></line></svg>
+                <span>New Folder</span>
+              </button>
+            </div>
+
+            <!-- Explorer Breadcrumbs & Toolbar (Path, Search, Sort, View Mode) -->
+            <div class="home-main__head">
+              <div class="home-main__left">
+                <div id="homeBreadcrumbs" class="home-breadcrumbs" aria-label="Folder path" hidden>
+                  <button type="button" id="folderUpBtn" class="home-up-btn" title="Up one folder" aria-label="Up one folder">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                  </button>
+                  <nav id="breadcrumbTrail" class="home-breadcrumbs__trail" aria-label="Breadcrumb"></nav>
+                </div>
+                <div class="home-main__titles">
+                  <h1 id="homeSectionTitle" class="home-main__title">Recent</h1>
+                  <span id="homeSectionHint" class="home-main__hint">Right-click for options · Double-click to open</span>
+                </div>
+              </div>
+
+              <div class="home-explorer-controls">
+                <div class="home-search-wrap">
+                  <svg class="home-search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                  <input type="search" id="homeSearchInput" class="home-search-input" dir="auto" placeholder="Search files &amp; folders…" aria-label="Search files and folders">
+                </div>
+                <select id="homeSortSelect" class="home-sort-select" aria-label="Sort items">
+                  <option value="date">Date</option>
+                  <option value="name">Name</option>
+                  <option value="size">Size</option>
+                </select>
+                <div class="home-view-toggle" role="group" aria-label="View layout">
+                  <button type="button" id="viewGridBtn" class="home-view-btn is-active" title="Grid view" aria-label="Grid view" aria-pressed="true">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect></svg>
+                  </button>
+                  <button type="button" id="viewListBtn" class="home-view-btn" title="List view" aria-label="List view" aria-pressed="false">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
+                  </button>
+                </div>
+                <button type="button" id="toggleSelectModeBtn" class="home-select-btn" title="Select multiple files or folders" aria-pressed="false">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 11 12 14 22 4"></polyline><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg>
+                  <span>Select</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Multi-Select Bulk Action Bar -->
+            <div id="bulkActionBar" class="bulk-bar" role="toolbar" aria-label="Selected items actions" hidden>
+              <div class="bulk-bar__left">
+                <span id="bulkCountLabel" class="bulk-bar__count">0 selected</span>
+                <button type="button" id="bulkSelectAllBtn" class="bulk-bar__link">Select all</button>
+              </div>
+              <div class="bulk-bar__actions">
+                <button type="button" id="bulkMoveBtn" class="studio-btn studio-btn--subtle bulk-bar__btn" disabled>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+                  <span>Move</span>
+                </button>
+                <button type="button" id="bulkShareBtn" class="studio-btn studio-btn--subtle bulk-bar__btn" disabled>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+                  <span>Share</span>
+                </button>
+                <button type="button" id="bulkDeleteBtn" class="studio-btn studio-btn--danger-subtle bulk-bar__btn" disabled>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"></path></svg>
+                  <span>Delete</span>
+                </button>
+                <button type="button" id="bulkCancelBtn" class="studio-icon-btn studio-icon-btn--sm" title="Cancel selection (Esc)" aria-label="Cancel selection">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                </button>
+              </div>
+            </div>
+
+            <!-- Centerpiece Thumbnail Card Grid -->
+            <div id="recentGrid" class="recent-grid" role="list" aria-label="PDF documents"></div>
+
+            <!-- Empty / Drop State -->
+            <div id="recentEmpty" class="recent-empty" hidden>
+              <div id="studioDropZone" class="drop-zone home-drop-zone" role="button" tabindex="0" aria-label="Drag and drop PDF files here or click to browse your device">
+                <div class="drop-zone__icon" aria-hidden="true">
+                  <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <path d="M12 18v-6"></path>
+                    <path d="m9 15 3-3 3 3"></path>
+                  </svg>
+                </div>
+                <h2 id="emptyStateTitle" class="drop-zone__title">Drop PDF files here, or click to browse</h2>
+                <p id="emptyStateDesc" class="drop-zone__subtitle">Your recently opened PDFs and local study notes will appear here — 100% private in your browser.</p>
+                <div class="home-drop-zone__actions">
+                  <span id="emptyStateBtn" class="drop-zone__btn">Browse Device</span>
+                  <button type="button" id="trySamplePdfBtn" class="home-sample-btn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                    <span>Try 3-Page Sample PDF</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bottom-Right Footer Action -->
+            <div id="homeGridFooter" class="home-grid-footer" hidden>
+              <button type="button" id="clearRecentBtn" class="home-clear-btn">Clear recent</button>
+            </div>
+
+            <!-- Subtle Bottom Dock: Secondary Tools as Compact Icons -->
+            <footer class="home-tools-dock" aria-label="Additional PDF and image utilities">
+              <span class="home-tools-dock__label">More Tools</span>
+              <nav class="home-tools-dock__list" aria-label="Secondary tools">
+                <a href="tools/merge-pdf.html" class="home-tool-mini home-tool-mini--amber" title="Merge PDF" target="_blank" rel="noopener noreferrer">
+                  <span class="home-tool-mini__icon" aria-hidden="true">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="13" height="15" rx="2"></rect><path d="M4 7H3a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-1"></path></svg>
+                  </span>
+                  <span class="home-tool-mini__text">Merge</span>
+                </a>
+                <a href="tools/organize-pdf.html" class="home-tool-mini home-tool-mini--teal" title="Organize PDF" target="_blank" rel="noopener noreferrer">
+                  <span class="home-tool-mini__icon" aria-hidden="true">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect></svg>
+                  </span>
+                  <span class="home-tool-mini__text">Organize</span>
+                </a>
+                <a href="tools/extract-pdf-pages.html" class="home-tool-mini home-tool-mini--emerald" title="Extract PDF Pages" target="_blank" rel="noopener noreferrer">
+                  <span class="home-tool-mini__icon" aria-hidden="true">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><path d="M12 18v-6"></path><path d="m9 15 3-3 3 3"></path></svg>
+                  </span>
+                  <span class="home-tool-mini__text">Extract</span>
+                </a>
+                <a href="tools/watermark-pdf.html" class="home-tool-mini home-tool-mini--rose" title="Watermark PDF" target="_blank" rel="noopener noreferrer">
+                  <span class="home-tool-mini__icon" aria-hidden="true">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><path d="M8 15l8-4"></path><circle cx="9.5" cy="11.5" r="1"></circle><circle cx="14.5" cy="16.5" r="1"></circle></svg>
+                  </span>
+                  <span class="home-tool-mini__text">Watermark</span>
+                </a>
+                <a href="tools/protect-pdf.html" class="home-tool-mini home-tool-mini--indigo" title="Protect PDF" target="_blank" rel="noopener noreferrer">
+                  <span class="home-tool-mini__icon" aria-hidden="true">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                  </span>
+                  <span class="home-tool-mini__text">Protect</span>
+                </a>
+                <span class="home-tools-dock__sep" aria-hidden="true"></span>
+                <a href="tools/compress-image.html" class="home-tool-mini home-tool-mini--blue" title="Compress Images" target="_blank" rel="noopener noreferrer">
+                  <span class="home-tool-mini__icon" aria-hidden="true">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+                  </span>
+                  <span class="home-tool-mini__text">Compress</span>
+                </a>
+                <a href="tools/convert-image.html" class="home-tool-mini home-tool-mini--cyan" title="Resize &amp; Convert Images" target="_blank" rel="noopener noreferrer">
+                  <span class="home-tool-mini__icon" aria-hidden="true">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
+                  </span>
+                  <span class="home-tool-mini__text">Resize</span>
+                </a>
+                <a href="tools/images-to-pdf.html" class="home-tool-mini home-tool-mini--orange" title="Images to PDF" target="_blank" rel="noopener noreferrer">
+                  <span class="home-tool-mini__icon" aria-hidden="true">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="12" height="14" rx="2"></rect><path d="M9 17v2a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"></path></svg>
+                  </span>
+                  <span class="home-tool-mini__text">Img to PDF</span>
+                </a>
+                <a href="tools/pdf-to-images.html" class="home-tool-mini home-tool-mini--red" title="PDF to Images" target="_blank" rel="noopener noreferrer">
+                  <span class="home-tool-mini__icon" aria-hidden="true">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><circle cx="10" cy="13" r="1.5"></circle><path d="m17 18-3-3-4 4"></path></svg>
+                  </span>
+                  <span class="home-tool-mini__text">PDF to Img</span>
+                </a>
+              </nav>
+            </footer>
+          </div>
+
+          <!-- Right-Side Inspector Drawer (shown when a card is selected) -->
+          <aside id="homeInspector" class="home-inspector" aria-label="Selected file details" hidden>
+            <div class="home-inspector__head">
+              <span class="home-inspector__heading">File Details</span>
+              <button type="button" id="closeInspectorBtn" class="studio-icon-btn studio-icon-btn--sm" title="Close details" aria-label="Close details">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+              </button>
+            </div>
+
+            <div class="home-inspector__preview">
+              <div id="inspectorThumbWrap" class="home-inspector__thumb"></div>
+            </div>
+
+            <h2 id="inspectorName" class="home-inspector__name" dir="auto">document.pdf</h2>
+
+            <dl class="home-inspector__meta">
+              <div class="home-inspector__row">
+                <dt>Last opened</dt>
+                <dd id="inspectorDate">Today</dd>
+              </div>
+              <div class="home-inspector__row">
+                <dt>Pages</dt>
+                <dd id="inspectorPages">1</dd>
+              </div>
+              <div class="home-inspector__row">
+                <dt>Size</dt>
+                <dd id="inspectorSize">0 KB</dd>
+              </div>
+              <div class="home-inspector__row">
+                <dt>Storage</dt>
+                <dd id="inspectorStatus">Local IndexedDB</dd>
+              </div>
+            </dl>
+
+            <div class="home-inspector__folder">
+              <label for="inspectorFolderSelect" class="home-inspector__folder-label">Folder</label>
+              <select id="inspectorFolderSelect" class="home-inspector__folder-select" dir="auto">
+                <option value="">None (Unfiled)</option>
+              </select>
+            </div>
+
+            <div class="home-inspector__actions">
+              <button type="button" id="inspectorOpenBtn" class="studio-btn studio-btn--primary home-inspector__btn-full">
+                Open in Studio
+              </button>
+              <button type="button" id="inspectorRenameBtn" class="studio-btn studio-btn--subtle home-inspector__btn-full">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>
+                <span>Rename</span>
+              </button>
+              <button type="button" id="inspectorStarBtn" class="studio-btn studio-btn--subtle home-inspector__btn-full">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <span id="inspectorStarLabel">Star / Pin</span>
+              </button>
+              <button type="button" id="inspectorRemoveBtn" class="studio-btn studio-btn--danger-subtle home-inspector__btn-full">
+                Remove from recent
+              </button>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Rendered PDF Pages Stack -->
+        <div id="pagesContainer" class="studio-pages" hidden></div>
+
+        <!-- Floating Search-in-PDF Bar (Ctrl+F) -->
+        <div id="pdfFindBar" class="studio-findbar" role="search" aria-label="Search inside PDF" hidden>
+          <svg class="studio-findbar__icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input type="search" id="pdfFindInput" class="studio-findbar__input" dir="auto" placeholder="Find in PDF…" aria-label="Find text in PDF" autocomplete="off">
+          <span id="pdfFindCount" class="studio-findbar__count"></span>
+          <button type="button" id="pdfFindPrevBtn" class="studio-findbar__btn" title="Previous match (Shift+Enter)" aria-label="Previous match" disabled>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"></polyline></svg>
+          </button>
+          <button type="button" id="pdfFindNextBtn" class="studio-findbar__btn" title="Next match (Enter)" aria-label="Next match" disabled>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <button type="button" id="pdfFindCloseBtn" class="studio-findbar__btn" title="Close search (Esc)" aria-label="Close search">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
+        </div>
+
+        <!-- Subtle Floating Exit Pill shown only in Focus Mode -->
+        <div id="focusExitBar" class="studio-focus-bar" hidden>
+          <span id="focusPageBadge" class="studio-focus-bar__page">1 / 1</span>
+          <button type="button" id="exitFocusBtn" class="studio-focus-bar__btn" title="Exit Focus Mode (Esc or F)">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 14 10 14 10 20"></polyline><polyline points="20 10 14 10 14 4"></polyline><line x1="14" y1="10" x2="21" y2="3"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
+            <span>Exit Focus</span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- ========== Compact Floating Annotation Dock ========== -->
+    <div id="toolPalette" class="studio-dock" role="region" aria-label="Annotation tools" hidden>
+      <!-- Collapsible Secondary Popover (Stroke size, Pen/Eraser style, Stylus Only) -->
+      <div id="dockMorePopover" class="studio-dock__popover" role="dialog" aria-label="Stroke and stylus settings" hidden>
+        <!-- Contextual Options (Pen style / Eraser mode) -->
+        <div id="dockOptionsGroup" class="dock-pop__row" role="group" aria-labelledby="dockOptionsLabel" hidden>
+          <span id="dockOptionsLabel" class="dock-pop__label">Style</span>
+          <div id="penSubOptions" class="dock-pop__controls" hidden>
+            <button type="button" class="studio-sub-btn is-active" data-pen-style="fountain" title="Fountain pen with pressure sensitivity">Fountain</button>
+            <button type="button" class="studio-sub-btn" data-pen-style="ballpoint" title="Uniform ballpoint line">Ballpoint</button>
+          </div>
+          <div id="eraserSubOptions" class="dock-pop__controls" hidden>
+            <button type="button" class="studio-sub-btn is-active" data-eraser-mode="object" title="Erase whole strokes on touch">Stroke</button>
+            <button type="button" class="studio-sub-btn" data-eraser-mode="area" title="Erase only the touched area">Area</button>
+          </div>
+          <div id="textSubOptions" class="dock-pop__controls" hidden>
+            <button type="button" class="studio-sub-btn is-active" data-text-weight="normal" title="Regular text">Normal</button>
+            <button type="button" class="studio-sub-btn" data-text-weight="bold" title="Bold text"><strong>Bold</strong></button>
+          </div>
+          <div id="shapeSubOptions" class="dock-pop__controls" hidden>
+            <button type="button" class="studio-sub-btn is-active" data-shape-type="arrow" title="Draw arrow">↗ Arrow</button>
+            <button type="button" class="studio-sub-btn" data-shape-type="line" title="Draw straight line">╱ Line</button>
+            <button type="button" class="studio-sub-btn" data-shape-type="rect" title="Draw rectangle">▢ Box</button>
+            <button type="button" class="studio-sub-btn" data-shape-type="ellipse" title="Draw circle or oval">◯ Circle</button>
+            <button type="button" class="studio-sub-btn" data-shape-type="triangle" title="Draw triangle">△ Triangle</button>
+            <button type="button" class="studio-sub-btn" data-shape-type="star" title="Draw star">☆ Star</button>
+          </div>
+        </div>
+
+        <!-- Stroke Size Presets + Slider -->
+        <div id="sizeSection" class="dock-pop__row" role="group" aria-labelledby="dockSizeLabel">
+          <span id="dockSizeLabel" class="dock-pop__label">Size</span>
+          <div class="dock-pop__controls studio-sizes">
+            <button type="button" class="studio-size-preset" data-size="2" title="Fine (2px)">Fine</button>
+            <button type="button" class="studio-size-preset is-active" data-size="4" title="Medium (4px)">Med</button>
+            <button type="button" class="studio-size-preset" data-size="8" title="Thick (8px)">Thick</button>
+            <button type="button" class="studio-size-preset" data-size="18" title="Marker (18px)">Marker</button>
+          </div>
+          <div class="studio-size-slider-wrap">
+            <input type="range" id="strokeWidthSlider" class="studio-size-slider" min="1" max="36" value="4" aria-label="Custom stroke width">
+            <span id="strokePreview" class="studio-stroke-preview" aria-hidden="true"><span id="strokePreviewDot"></span></span>
+            <span id="strokeWidthValue" class="studio-size-val">4px</span>
+          </div>
+        </div>
+
+        <!-- Palm Rejection / Stylus Only Toggle -->
+        <div class="dock-pop__row dock-pop__row--inline" role="group" aria-labelledby="dockInputLabel">
+          <span id="dockInputLabel" class="dock-pop__label">Palm Rejection</span>
+          <button type="button" id="stylusOnlyBtn" class="studio-palm-btn" title="Palm rejection: only a stylus draws, finger touch scrolls" aria-pressed="false">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"></path></svg>
+            <span>Stylus Only</span>
+            <span id="stylusBadge" class="studio-palm-badge">OFF</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Instant Compact Shape Picker Strip (auto-visible whenever Shapes tool is active) -->
+      <div id="shapeQuickBar" class="studio-shape-bar" role="group" aria-label="Choose shape" hidden>
+        <button type="button" class="studio-shape-pill is-active" data-shape-type="arrow" title="Arrow" aria-pressed="true">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="19" x2="19" y2="5"></line><polyline points="10 5 19 5 19 14"></polyline></svg>
+          <span>Arrow</span>
+        </button>
+        <button type="button" class="studio-shape-pill" data-shape-type="line" title="Straight Line" aria-pressed="false">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="20" x2="20" y2="4"></line></svg>
+          <span>Line</span>
+        </button>
+        <button type="button" class="studio-shape-pill" data-shape-type="rect" title="Rectangle / Square" aria-pressed="false">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"></rect></svg>
+          <span>Box</span>
+        </button>
+        <button type="button" class="studio-shape-pill" data-shape-type="ellipse" title="Circle / Oval" aria-pressed="false">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle></svg>
+          <span>Circle</span>
+        </button>
+        <button type="button" class="studio-shape-pill" data-shape-type="triangle" title="Triangle" aria-pressed="false">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3L22 20H2L12 3z"></path></svg>
+          <span>Triangle</span>
+        </button>
+        <button type="button" class="studio-shape-pill" data-shape-type="star" title="Star" aria-pressed="false">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <span>Star</span>
+        </button>
+      </div>
+
+      <!-- Compact Main Floating Bar -->
+      <div class="studio-dock__bar">
+        <button type="button" id="dockDragHandle" class="studio-dock__drag" title="Drag to move toolbar anywhere" aria-label="Drag to move toolbar">
+          <svg width="12" height="16" viewBox="0 0 12 16" fill="currentColor" aria-hidden="true">
+            <circle cx="3.5" cy="3" r="1.3"></circle>
+            <circle cx="8.5" cy="3" r="1.3"></circle>
+            <circle cx="3.5" cy="8" r="1.3"></circle>
+            <circle cx="8.5" cy="8" r="1.3"></circle>
+            <circle cx="3.5" cy="13" r="1.3"></circle>
+            <circle cx="8.5" cy="13" r="1.3"></circle>
+          </svg>
+        </button>
+
+        <button type="button" id="dockPositionBtn" class="studio-dock__pos-btn" title="Move toolbar to bottom" aria-label="Toggle toolbar top or bottom">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"></rect><line x1="3" y1="15" x2="21" y2="15"></line></svg>
+        </button>
+
+        <button type="button" id="togglePaletteBtn" class="studio-dock__toggle" title="Minimize or expand the toolbar" aria-label="Toggle annotation dock" aria-expanded="true" aria-controls="paletteBody">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+
+        <div id="paletteBody" class="studio-dock__body">
+          <!-- Primary Tools -->
+          <div class="dock-tools" role="group" aria-label="Primary annotation tools">
+            <button type="button" class="studio-tool-btn is-active" data-tool="select" title="Select text &amp; pan (V)" aria-pressed="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2"></path><path d="M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2"></path><path d="M10 10.5V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v8"></path><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"></path></svg>
+              <span>Select</span>
+            </button>
+            <button type="button" class="studio-tool-btn" data-tool="pen" title="Pen (P)" aria-pressed="false">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path><path d="M2 2l7.586 7.586"></path><circle cx="11" cy="11" r="2"></circle></svg>
+              <span>Pen</span>
+            </button>
+            <button type="button" class="studio-tool-btn" data-tool="text" title="Type text anywhere (T)" aria-pressed="false">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 7 4 4 20 4 20 7"></polyline><line x1="9" y1="20" x2="15" y2="20"></line><line x1="12" y1="4" x2="12" y2="20"></line></svg>
+              <span>Text</span>
+            </button>
+            <button type="button" class="studio-tool-btn" data-tool="shape" title="Draw Arrow, Box, or Circle (S)" aria-pressed="false">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="10" width="11" height="11" rx="2"></rect><circle cx="16.5" cy="7.5" r="4.5"></circle></svg>
+              <span>Shapes</span>
+            </button>
+            <button type="button" class="studio-tool-btn" data-tool="highlighter" title="Highlighter (H)" aria-pressed="false">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 11-6 6v3h9l3-3"></path><path d="m22 12-4.6 4.6a2 2 0 0 1-2.8 0l-5.2-5.2a2 2 0 0 1 0-2.8L14 4"></path></svg>
+              <span>Highlight</span>
+            </button>
+            <button type="button" class="studio-tool-btn" data-tool="eraser" title="Eraser (E)" aria-pressed="false">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 21-4.3-4.3c-1-1-1-2.5 0-3.4l9.6-9.6c1-1 2.5-1 3.4 0l5.6 5.6c1 1 1 2.5 0 3.4L13 21"></path><path d="M22 21H7"></path><path d="m5 11 9 9"></path></svg>
+              <span>Eraser</span>
+            </button>
+          </div>
+
+          <span class="studio-dock__sep" aria-hidden="true"></span>
+
+          <!-- Quick Color Swatches -->
+          <div id="colorSection" class="studio-colors" role="group" aria-label="Quick colors">
+            <button type="button" class="studio-swatch is-active" data-color="#111827" style="--swatch:#111827" title="Black" aria-label="Black"></button>
+            <button type="button" class="studio-swatch" data-color="#2563eb" style="--swatch:#2563eb" title="Blue" aria-label="Blue"></button>
+            <button type="button" class="studio-swatch" data-color="#dc2626" style="--swatch:#dc2626" title="Red" aria-label="Red"></button>
+            <button type="button" class="studio-swatch" data-color="#059669" style="--swatch:#059669" title="Green" aria-label="Green"></button>
+            <button type="button" class="studio-swatch" data-color="#eab308" style="--swatch:#eab308" title="Yellow" aria-label="Yellow"></button>
+            <button type="button" class="studio-swatch" data-color="#ea580c" style="--swatch:#ea580c" title="Orange" aria-label="Orange"></button>
+            <button type="button" class="studio-swatch" data-color="#7c3aed" style="--swatch:#7c3aed" title="Purple" aria-label="Purple"></button>
+            <label class="studio-color-picker" title="Custom color">
+              <input type="color" id="customColorInput" value="#2563eb" aria-label="Pick a custom color">
+              <span class="studio-color-picker__ring" aria-hidden="true">+</span>
+            </label>
+          </div>
+
+          <span class="studio-dock__sep" aria-hidden="true"></span>
+
+          <!-- More Settings Toggle (shows active stroke px & stylus dot) -->
+          <button
+            type="button"
+            id="moreToolsBtn"
+            class="studio-more-btn"
+            aria-haspopup="true"
+            aria-expanded="false"
+            aria-controls="dockMorePopover"
+            title="Stroke size, style &amp; Stylus Only settings"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="4" y1="21" x2="4" y2="14"></line>
+              <line x1="4" y1="10" x2="4" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="12"></line>
+              <line x1="12" y1="8" x2="12" y2="3"></line>
+              <line x1="20" y1="21" x2="20" y2="16"></line>
+              <line x1="20" y1="12" x2="20" y2="3"></line>
+              <line x1="1" y1="14" x2="7" y2="14"></line>
+              <line x1="9" y1="8" x2="15" y2="8"></line>
+              <line x1="17" y1="16" x2="23" y2="16"></line>
+            </svg>
+            <span id="dockSizeChip" class="studio-more-btn__chip">4px</span>
+            <span id="dockStylusDot" class="studio-more-btn__stylus" title="Stylus Only is ON" hidden></span>
+            <span class="studio-more-btn__label">More</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========== Windows-Style Right-Click Context Menu ========== -->
+    <div id="explorerContextMenu" class="explorer-ctx" role="menu" aria-label="Item actions" hidden></div>
+
+    <!-- ========== Rename File Dialog ========== -->
+    <dialog id="renameDialog" class="studio-dialog" aria-labelledby="renameDialogTitle">
+      <form id="renameForm" method="dialog" class="studio-dialog__form">
+        <h2 id="renameDialogTitle" class="studio-dialog__title">Rename File</h2>
+        <label for="renameInput" class="studio-dialog__label">New name</label>
+        <input type="text" id="renameInput" class="studio-dialog__input" dir="auto" maxlength="120" autocomplete="off">
+        <p id="renameError" class="studio-dialog__error" role="alert" hidden></p>
+        <div class="studio-dialog__actions">
+          <button type="button" id="renameCancelBtn" class="studio-btn studio-btn--subtle">Cancel</button>
+          <button type="submit" id="renameConfirmBtn" class="studio-btn studio-btn--primary">Save Name</button>
+        </div>
+      </form>
+    </dialog>
+
+    <!-- ========== New / Edit Folder Dialog ========== -->
+    <dialog id="folderDialog" class="studio-dialog" aria-labelledby="folderDialogTitle">
+      <form id="folderForm" method="dialog" class="studio-dialog__form">
+        <h2 id="folderDialogTitle" class="studio-dialog__title">Create New Folder</h2>
+        <p class="studio-dialog__desc">Group your PDFs and study notes locally. You can drag files onto a folder or move them from File Details.</p>
+        <label for="folderNameInput" class="studio-dialog__label">Folder name</label>
+        <input type="text" id="folderNameInput" class="studio-dialog__input" dir="auto" maxlength="60" autocomplete="off" placeholder="e.g. Study Notes, STEP Exam, Work">
+        <div class="folder-colors" role="group" aria-label="Folder color">
+          <button type="button" class="folder-color-dot is-active" data-folder-color="#2563eb" style="--fcolor:#2563eb" aria-label="Blue"></button>
+          <button type="button" class="folder-color-dot" data-folder-color="#d97706" style="--fcolor:#d97706" aria-label="Amber"></button>
+          <button type="button" class="folder-color-dot" data-folder-color="#059669" style="--fcolor:#059669" aria-label="Emerald"></button>
+          <button type="button" class="folder-color-dot" data-folder-color="#7c3aed" style="--fcolor:#7c3aed" aria-label="Purple"></button>
+          <button type="button" class="folder-color-dot" data-folder-color="#e11d48" style="--fcolor:#e11d48" aria-label="Rose"></button>
+          <button type="button" class="folder-color-dot" data-folder-color="#475569" style="--fcolor:#475569" aria-label="Slate"></button>
+        </div>
+        <p id="folderError" class="studio-dialog__error" role="alert" hidden></p>
+        <div class="studio-dialog__actions">
+          <button type="button" id="folderCancelBtn" class="studio-btn studio-btn--subtle">Cancel</button>
+          <button type="submit" id="folderConfirmBtn" class="studio-btn studio-btn--primary">Create Folder</button>
+        </div>
+      </form>
+    </dialog>
+
+    <!-- ========== New Study Note Dialog (Paper Templates & Color) ========== -->
+    <dialog id="newNoteDialog" class="studio-dialog studio-dialog--wide" aria-labelledby="newNoteDialogTitle">
+      <form id="newNoteForm" method="dialog" class="studio-dialog__form">
+        <h2 id="newNoteDialogTitle" class="studio-dialog__title">New Study Note</h2>
+        <p class="studio-dialog__desc">Pick your paper style, background tone, and page count to start writing locally.</p>
+
+        <label for="newNoteTitleInput" class="studio-dialog__label">Note title</label>
+        <input type="text" id="newNoteTitleInput" class="studio-dialog__input" dir="auto" maxlength="100" autocomplete="off" placeholder="e.g. STEP Grammar Notes">
+
+        <span class="studio-dialog__label">Paper style</span>
+        <div class="page-tpl-grid page-tpl-grid--6" role="radiogroup" aria-label="Note paper style">
+          <button type="button" class="page-tpl-card is-active" data-note-tpl="ruled" aria-pressed="true">
+            <span class="page-tpl-card__preview page-tpl-card__preview--ruled" aria-hidden="true"></span>
+            <span class="page-tpl-card__label">Ruled</span>
+          </button>
+          <button type="button" class="page-tpl-card" data-note-tpl="wide-ruled" aria-pressed="false">
+            <span class="page-tpl-card__preview page-tpl-card__preview--wide" aria-hidden="true"></span>
+            <span class="page-tpl-card__label">Wide Ruled</span>
+          </button>
+          <button type="button" class="page-tpl-card" data-note-tpl="blank" aria-pressed="false">
+            <span class="page-tpl-card__preview page-tpl-card__preview--blank" aria-hidden="true"></span>
+            <span class="page-tpl-card__label">Blank</span>
+          </button>
+          <button type="button" class="page-tpl-card" data-note-tpl="grid" aria-pressed="false">
+            <span class="page-tpl-card__preview page-tpl-card__preview--grid" aria-hidden="true"></span>
+            <span class="page-tpl-card__label">Grid</span>
+          </button>
+          <button type="button" class="page-tpl-card" data-note-tpl="dotted" aria-pressed="false">
+            <span class="page-tpl-card__preview page-tpl-card__preview--dotted" aria-hidden="true"></span>
+            <span class="page-tpl-card__label">Dotted</span>
+          </button>
+          <button type="button" class="page-tpl-card" data-note-tpl="cornell" aria-pressed="false">
+            <span class="page-tpl-card__preview page-tpl-card__preview--cornell" aria-hidden="true"></span>
+            <span class="page-tpl-card__label">Cornell</span>
+          </button>
+        </div>
+
+        <div class="note-dialog-row">
+          <div class="note-dialog-col">
+            <span class="studio-dialog__label">Paper tone</span>
+            <div class="paper-tone-group" role="radiogroup" aria-label="Paper tone">
+              <button type="button" class="paper-tone-btn is-active" data-note-tone="white" aria-pressed="true">
+                <span class="paper-tone-swatch paper-tone-swatch--white" aria-hidden="true"></span>
+                <span>White</span>
+              </button>
+              <button type="button" class="paper-tone-btn" data-note-tone="cream" aria-pressed="false">
+                <span class="paper-tone-swatch paper-tone-swatch--cream" aria-hidden="true"></span>
+                <span>Cream</span>
+              </button>
+              <button type="button" class="paper-tone-btn" data-note-tone="dark" aria-pressed="false">
+                <span class="paper-tone-swatch paper-tone-swatch--dark" aria-hidden="true"></span>
+                <span>Dark</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="note-dialog-col note-dialog-col--sm">
+            <label for="newNotePageCount" class="studio-dialog__label">Pages</label>
+            <select id="newNotePageCount" class="home-inspector__folder-select">
+              <option value="1" selected>1 page</option>
+              <option value="3">3 pages</option>
+              <option value="5">5 pages</option>
+              <option value="10">10 pages</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="studio-dialog__actions">
+          <button type="button" id="newNoteCancelBtn" class="studio-btn studio-btn--subtle">Cancel</button>
+          <button type="submit" id="newNoteConfirmBtn" class="studio-btn studio-btn--primary">Create Note</button>
+        </div>
+      </form>
+    </dialog>
+
+    <!-- ========== Add New Page Dialog ========== -->
+    <dialog id="addPageDialog" class="studio-dialog studio-dialog--wide" aria-labelledby="addPageDialogTitle">
+      <form id="addPageForm" method="dialog" class="studio-dialog__form">
+        <h2 id="addPageDialogTitle" class="studio-dialog__title">Add New Page</h2>
+        <p class="studio-dialog__desc">Choose a paper style and where to insert it. Your existing ink and annotations stay preserved.</p>
+
+        <div class="page-tpl-grid page-tpl-grid--6" role="radiogroup" aria-label="Page template">
+          <button type="button" class="page-tpl-card is-active" data-page-tpl="ruled" aria-pressed="true">
+            <span class="page-tpl-card__preview page-tpl-card__preview--ruled" aria-hidden="true"></span>
+            <span class="page-tpl-card__label">Ruled</span>
+          </button>
+          <button type="button" class="page-tpl-card" data-page-tpl="wide-ruled" aria-pressed="false">
+            <span class="page-tpl-card__preview page-tpl-card__preview--wide" aria-hidden="true"></span>
+            <span class="page-tpl-card__label">Wide Ruled</span>
+          </button>
+          <button type="button" class="page-tpl-card" data-page-tpl="blank" aria-pressed="false">
+            <span class="page-tpl-card__preview page-tpl-card__preview--blank" aria-hidden="true"></span>
+            <span class="page-tpl-card__label">Blank</span>
+          </button>
+          <button type="button" class="page-tpl-card" data-page-tpl="grid" aria-pressed="false">
+            <span class="page-tpl-card__preview page-tpl-card__preview--grid" aria-hidden="true"></span>
+            <span class="page-tpl-card__label">Grid</span>
+          </button>
+          <button type="button" class="page-tpl-card" data-page-tpl="dotted" aria-pressed="false">
+            <span class="page-tpl-card__preview page-tpl-card__preview--dotted" aria-hidden="true"></span>
+            <span class="page-tpl-card__label">Dotted</span>
+          </button>
+          <button type="button" class="page-tpl-card" data-page-tpl="cornell" aria-pressed="false">
+            <span class="page-tpl-card__preview page-tpl-card__preview--cornell" aria-hidden="true"></span>
+            <span class="page-tpl-card__label">Cornell</span>
+          </button>
+        </div>
+
+        <div class="note-dialog-row">
+          <div class="note-dialog-col">
+            <span class="studio-dialog__label">Paper tone</span>
+            <div class="paper-tone-group" role="radiogroup" aria-label="Add page paper tone">
+              <button type="button" class="paper-tone-btn is-active" data-page-tone="white" aria-pressed="true">
+                <span class="paper-tone-swatch paper-tone-swatch--white" aria-hidden="true"></span>
+                <span>White</span>
+              </button>
+              <button type="button" class="paper-tone-btn" data-page-tone="cream" aria-pressed="false">
+                <span class="paper-tone-swatch paper-tone-swatch--cream" aria-hidden="true"></span>
+                <span>Cream</span>
+              </button>
+              <button type="button" class="paper-tone-btn" data-page-tone="dark" aria-pressed="false">
+                <span class="paper-tone-swatch paper-tone-swatch--dark" aria-hidden="true"></span>
+                <span>Dark</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="note-dialog-col note-dialog-col--sm">
+            <label for="addPagePosition" class="studio-dialog__label">Insert position</label>
+            <select id="addPagePosition" class="home-inspector__folder-select">
+              <option value="after">After current page</option>
+              <option value="end">At end of PDF</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="studio-dialog__actions">
+          <button type="button" id="addPageCancelBtn" class="studio-btn studio-btn--subtle">Cancel</button>
+          <button type="submit" id="addPageConfirmBtn" class="studio-btn studio-btn--primary">Add Page</button>
+        </div>
+      </form>
+    </dialog>
+
+    <!-- ========== Bulk Move Selected Items Dialog ========== -->
+    <dialog id="bulkMoveDialog" class="studio-dialog" aria-labelledby="bulkMoveDialogTitle">
+      <form id="bulkMoveForm" method="dialog" class="studio-dialog__form">
+        <h2 id="bulkMoveDialogTitle" class="studio-dialog__title">Move Selected Items</h2>
+        <p id="bulkMoveDesc" class="studio-dialog__desc">Choose the destination folder for your selected files and folders.</p>
+        <label for="bulkMoveSelect" class="studio-dialog__label">Destination folder</label>
+        <select id="bulkMoveSelect" class="home-inspector__folder-select" dir="auto">
+          <option value="">Files (Root)</option>
+        </select>
+        <div class="studio-dialog__actions">
+          <button type="button" id="bulkMoveCancelBtn" class="studio-btn studio-btn--subtle">Cancel</button>
+          <button type="submit" id="bulkMoveConfirmBtn" class="studio-btn studio-btn--primary">Move Here</button>
+        </div>
+      </form>
+    </dialog>
+
+    <!-- ========== Extract Pages Dialog ========== -->
+    <dialog id="extractDialog" class="studio-dialog" aria-labelledby="extractDialogTitle">
+      <form id="extractForm" method="dialog" class="studio-dialog__form">
+        <h2 id="extractDialogTitle" class="studio-dialog__title">Extract pages</h2>
+        <p class="studio-dialog__desc">Enter pages or ranges, e.g. <strong>1-3, 5, 8-10</strong>. The result downloads as a new PDF — your open document is not changed.</p>
+        <label for="extractRangeInput" class="studio-dialog__label">Pages (of <span id="extractTotalPages">0</span>)</label>
+        <input type="text" id="extractRangeInput" class="studio-dialog__input" autocomplete="off" spellcheck="false" placeholder="e.g. 1-3, 5">
+        <p id="extractError" class="studio-dialog__error" role="alert" hidden></p>
+        <label class="studio-dialog__check">
+          <input type="checkbox" id="extractIncludeInk" checked>
+          <span>Include my annotations</span>
+        </label>
+        <div class="studio-dialog__actions">
+          <button type="button" id="extractCancelBtn" class="studio-btn studio-btn--subtle">Cancel</button>
+          <button type="submit" id="extractConfirmBtn" class="studio-btn studio-btn--primary">Extract &amp; Download</button>
+        </div>
+      </form>
+    </dialog>
+  </div>
+
+  <!-- Core scripts (PDF.js, pdf-lib & JSZip are lazy-loaded on demand by pdf-studio.js) -->
+  <script src="js/shared.js" defer></script>
+  <script src="tools/pdf-studio.js" defer></script>
+</body>
+</html>
