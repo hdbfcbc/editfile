@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <!-- Character Encoding & Responsive Viewport -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Meta Tags for Watermark PDF -->
+  <title>Add Watermark to PDF Online Free (Text &amp; Live Preview) | EditFileOS</title>
+  <meta name="description" content="Add custom text watermarks to PDF files directly inside your browser with EditFileOS — adjust text, opacity, font size, angle, and position with live preview and zero server uploads.">
+  <meta name="keywords" content="watermark PDF, add watermark to PDF free, PDF text stamp, confidential PDF watermark, client-side PDF watermark, EditFileOS">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://editfileos.com/tools/watermark-pdf.html" />
+
+  <!-- Open Graph Social Sharing Tags -->
+  <meta property="og:site_name" content="EditFileOS">
+  <meta property="og:title" content="Add Watermark to PDF Online Free (Text &amp; Live Preview) | EditFileOS">
+  <meta property="og:description" content="Stamp custom text watermarks across PDF pages with live visual preview, opacity, angle, and placement controls — 100% private inside your browser.">
+  <meta property="og:url" content="https://editfileos.com/tools/watermark-pdf.html">
+  <meta property="og:image" content="https://editfileos.com/assets/logo.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="../assets/logo-icon.png">
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Unified Stylesheet -->
+  <link rel="stylesheet" href="../css/main.css">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "name": "Watermark PDF - EditFileOS",
+          "url": "https://editfileos.com/tools/watermark-pdf.html",
+          "applicationCategory": "UtilityApplication",
+          "operatingSystem": "All",
+          "inLanguage": "en",
+          "description": "Free client-side tool to add customizable text watermarks to PDF documents with live preview directly inside your browser.",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Are my PDF files uploaded to a server when adding a watermark?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Live preview rendering via pdf.js and watermark embedding via pdf-lib happen 100% locally inside your browser — your documents never leave your device."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I use non-English text or special symbols in my PDF watermark?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Watermarks are rendered using your browser's native text engine as high-resolution transparent stamps so international scripts and symbols appear accurately. Always check the live preview before exporting."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I watermark only specific pages or repeat the watermark across the whole page?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. You can apply the watermark to all pages, the first page only, or a custom page range (like 1-3, 5), and choose centered, corner, or tiled placement."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+</head>
+<body data-page="watermark-pdf" data-base-path="../">
+  <!-- ================= Unified Header ================= -->
+  <header id="site-header"></header>
+
+  <!-- ================= Main Content ================= -->
+  <main class="main-content">
+    <!-- Breadcrumb -->
+    <div class="container breadcrumb-bar">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span aria-hidden="true">/</span>
+        <span class="breadcrumb__current">Watermark PDF</span>
+      </nav>
+    </div>
+
+    <!-- Tool Hero & Privacy Banner -->
+    <section class="hero hero--compact">
+      <div class="container hero__inner">
+        <h1 class="hero__title">Add Watermark to PDF</h1>
+        <p class="hero__subtitle">
+          Stamp clean text watermarks onto worksheets, exams, drafts, and handouts with live preview of text, opacity, font size, angle, and placement.
+        </p>
+
+        <div class="privacy-banner" role="note" aria-label="Privacy Notice">
+          <svg class="privacy-banner__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            <path d="m9 12 2 2 4-4"></path>
+          </svg>
+          <span>Your PDF is watermarked 100% locally inside your browser — zero server uploads</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Watermark PDF Tool Card ================= -->
+    <section id="watermark-pdf-tool" class="tool-section" aria-label="Watermark PDF Workspace">
+      <div class="container">
+        <div class="tool-card">
+          <!-- Shared Drop Zone -->
+          <div
+            id="dropZone"
+            class="drop-zone"
+            role="button"
+            tabindex="0"
+            aria-label="Drag and drop a PDF file here or click to browse"
+          >
+            <input
+              type="file"
+              id="fileInput"
+              class="drop-zone__input"
+              accept="application/pdf,.pdf"
+              aria-hidden="true"
+              tabindex="-1"
+            >
+            <div class="drop-zone__icon" aria-hidden="true">
+              <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <path d="M8 15l8-4"></path>
+                <circle cx="9.5" cy="11.5" r="1"></circle>
+                <circle cx="14.5" cy="16.5" r="1"></circle>
+              </svg>
+            </div>
+            <h2 class="drop-zone__title">Drag &amp; drop a PDF file here, or click to select</h2>
+            <p class="drop-zone__subtitle">Customize watermark text, opacity, size, angle, and position with live preview</p>
+            <span class="drop-zone__btn">Select PDF File</span>
+          </div>
+
+          <!-- Active Workspace -->
+          <div id="watermarkWorkspace" class="pdf-workspace" hidden>
+            <div class="pdf-file-banner">
+              <div class="pdf-file-banner__meta">
+                <span class="pdf-file-banner__icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                  </svg>
+                </span>
+                <div>
+                  <h2 id="pdfFileName" class="pdf-file-banner__title"></h2>
+                  <div class="pdf-file-banner__details">
+                    <span id="pdfFileSize" class="summary-stats__pill" dir="ltr"></span>
+                    <span id="pdfPageCount" class="summary-stats__pill summary-stats__savings"></span>
+                  </div>
+                </div>
+              </div>
+              <button type="button" id="changeFileBtn" class="btn btn--ghost">Choose Another File</button>
+            </div>
+
+            <!-- Dynamic Special Character / Preview Notice -->
+            <div id="specialCharNotice" class="info-notice" role="note" hidden>
+              <svg class="info-notice__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="16" x2="12" y2="12"></line>
+                <line x1="12" y1="8" x2="12.01" y2="8"></line>
+              </svg>
+              <div>
+                <strong>Special Characters Detected:</strong> Your watermark text includes non-Latin characters or special symbols. Please verify how it looks in the live preview below before downloading the final PDF.
+              </div>
+            </div>
+
+            <!-- Watermark Controls -->
+            <div class="controls-panel" style="display:block; background:#f8fafc; border-radius:12px; padding:18px 20px;">
+              <div class="control-group" style="margin-bottom:14px;">
+                <label for="watermarkText" class="control-label">Watermark Text</label>
+                <input
+                  type="text"
+                  id="watermarkText"
+                  class="text-input"
+                  value="CONFIDENTIAL"
+                  maxlength="120"
+                  placeholder="Enter watermark text (e.g., DRAFT, CLASSROOM COPY, CONFIDENTIAL)"
+                  autocomplete="off"
+                >
+                <div class="quick-chips" style="margin-top:8px;" aria-label="Quick watermark presets">
+                  <button type="button" id="presetConfidential" class="chip-btn">CONFIDENTIAL</button>
+                  <button type="button" id="presetDraft" class="chip-btn">DRAFT</button>
+                  <button type="button" id="presetClassroom" class="chip-btn">CLASSROOM COPY</button>
+                  <button type="button" id="presetSample" class="chip-btn">SAMPLE</button>
+                  <button type="button" id="presetDoNotCopy" class="chip-btn">DO NOT COPY</button>
+                </div>
+              </div>
+
+              <div class="controls-grid">
+                <div class="control-group">
+                  <div class="control-header">
+                    <label for="fontSizeRange" class="control-label">Font Size</label>
+                    <span id="fontSizeValue" class="control-value">48 pt</span>
+                  </div>
+                  <input type="range" id="fontSizeRange" class="range-input" min="16" max="96" step="2" value="48">
+                </div>
+
+                <div class="control-group">
+                  <div class="control-header">
+                    <label for="opacityRange" class="control-label">Opacity</label>
+                    <span id="opacityValue" class="control-value">25%</span>
+                  </div>
+                  <input type="range" id="opacityRange" class="range-input" min="5" max="100" step="5" value="25">
+                </div>
+
+                <div class="control-group">
+                  <label for="positionSelect" class="control-label">Placement</label>
+                  <select id="positionSelect" class="select-input">
+                    <option value="center" selected>Center of Page</option>
+                    <option value="tiled">Tiled (Repeat Across Page)</option>
+                    <option value="top-left">Top Left</option>
+                    <option value="top-right">Top Right</option>
+                    <option value="bottom-left">Bottom Left</option>
+                    <option value="bottom-right">Bottom Right</option>
+                  </select>
+                </div>
+
+                <div class="control-group">
+                  <label for="angleSelect" class="control-label">Rotation Angle</label>
+                  <select id="angleSelect" class="select-input">
+                    <option value="-45" selected>-45° Diagonal (Recommended)</option>
+                    <option value="45">45° Diagonal</option>
+                    <option value="-30">-30° Gentle Tilt</option>
+                    <option value="0">0° Horizontal</option>
+                  </select>
+                </div>
+
+                <div class="control-group">
+                  <label for="colorSelect" class="control-label">Text Color</label>
+                  <select id="colorSelect" class="select-input">
+                    <option value="#475569" selected>Slate Gray (Subtle)</option>
+                    <option value="#dc2626">Crimson Red</option>
+                    <option value="#2563eb">Royal Blue</option>
+                    <option value="#0f172a">Dark Ink</option>
+                  </select>
+                </div>
+
+                <div class="control-group">
+                  <label for="pageScopeSelect" class="control-label">Apply to Pages</label>
+                  <select id="pageScopeSelect" class="select-input">
+                    <option value="all" selected>All Pages</option>
+                    <option value="first">First Page Only</option>
+                    <option value="custom">Custom Page Range</option>
+                  </select>
+                </div>
+              </div>
+
+              <div id="customRangeWrap" class="control-group" style="margin-top:12px;" hidden>
+                <label for="customRangeInput" class="control-label">Custom Page Range (e.g., 1-3, 5)</label>
+                <input
+                  type="text"
+                  id="customRangeInput"
+                  class="text-input"
+                  dir="ltr"
+                  placeholder="Example: 1-3, 5"
+                  autocomplete="off"
+                >
+                <p id="rangeFeedback" class="range-feedback" aria-live="polite"></p>
+              </div>
+
+              <div class="pages-toolbar__actions" style="margin-top:16px;">
+                <button type="button" id="applyWatermarkBtn" class="btn btn--primary" disabled>
+                  Apply Watermark &amp; Download PDF
+                </button>
+              </div>
+            </div>
+
+            <!-- Live Watermark Preview -->
+            <div>
+              <div class="pages-toolbar" style="margin-bottom:10px;">
+                <div class="pages-toolbar__meta">
+                  <span id="previewPageIndicator" class="summary-stats__pill">Preview: Page 1</span>
+                </div>
+                <div class="pages-toolbar__actions" style="display:flex; gap:8px;">
+                  <button type="button" id="prevPreviewPageBtn" class="btn btn--ghost btn--sm" disabled>
+                    ← Previous Page
+                  </button>
+                  <button type="button" id="nextPreviewPageBtn" class="btn btn--ghost btn--sm" disabled>
+                    Next Page →
+                  </button>
+                </div>
+              </div>
+
+              <div style="width:100%; overflow:auto; padding:18px; background:#e2e8f0; border:1px solid var(--border); border-radius:var(--radius-md); display:flex; justify-content:center;">
+                <canvas
+                  id="previewCanvas"
+                  style="max-width:100%; height:auto; background:#ffffff; box-shadow:0 4px 18px rgba(15, 23, 42, 0.14); border-radius:4px;"
+                  aria-label="Live PDF watermark preview"
+                ></canvas>
+              </div>
+            </div>
+
+            <!-- Result Banner -->
+            <div id="watermarkResultBanner" class="result-banner" hidden aria-live="polite">
+              <p id="watermarkResultInfo" class="result-banner__text"></p>
+              <button type="button" id="downloadWatermarkBtn" class="btn btn--success">
+                Download Watermarked PDF Again
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SEO Guide & FAQ Section ================= -->
+    <section class="seo-section" aria-label="How to Add a Watermark to PDF and FAQ">
+      <div class="container">
+        <div class="features-block">
+          <h2 class="section-title">How to Add a Watermark to a PDF on EditFileOS</h2>
+          <p class="section-intro">
+            Protect classroom handouts, student assignments, exam drafts, and business documents with clear text watermarks directly inside your browser.
+          </p>
+
+          <div class="features-grid">
+            <article class="feature-card">
+              <span class="feature-card__badge">1</span>
+              <h3 class="feature-card__title">Upload Your PDF</h3>
+              <p class="feature-card__desc">Drop or select any PDF file to load a live page preview locally on your device.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-card__badge">2</span>
+              <h3 class="feature-card__title">Customize &amp; Preview Live</h3>
+              <p class="feature-card__desc">Type your watermark text, pick opacity, size, color, angle, and placement, and inspect the live canvas preview.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-card__badge">3</span>
+              <h3 class="feature-card__title">Apply &amp; Download PDF</h3>
+              <p class="feature-card__desc">Click Apply Watermark &amp; Download PDF to save your stamped document immediately.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="faq-block">
+          <h2 class="section-title">Frequently Asked Questions About Watermarking PDFs</h2>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary class="faq-item__question">Is my PDF sent to a remote server when adding a watermark?</summary>
+              <p class="faq-item__answer">
+                No. All PDF previewing and watermark stamping run 100% locally inside your web browser with zero server uploads.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-item__question">What if my watermark includes special symbols or non-English characters?</summary>
+              <p class="faq-item__answer">
+                EditFileOS renders your watermark text via an offscreen high-DPI transparent canvas stamp so international scripts and symbols appear accurately. A helpful reminder appears whenever special characters are detected so you can confirm the live preview first.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-item__question">Can I apply a watermark only to selected pages?</summary>
+              <p class="faq-item__answer">
+                Yes. Under <strong>Apply to Pages</strong>, choose <strong>All Pages</strong>, <strong>First Page Only</strong>, or <strong>Custom Page Range</strong> (e.g., <strong>1-3, 5</strong>).
+              </p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= Unified Footer ================= -->
+  <footer id="site-footer"></footer>
+
+  <!-- Client-side PDF Libraries via CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer></script>
+  <script src="../js/shared.js" defer></script>
+  <script src="watermark-pdf.js" defer></script>
+</body>
+</html>
